@@ -1,0 +1,14 @@
+﻿Analyte,NHANES code,"Mean, cycles E-I","Mean, cycle J (raw)","Mean, cycle J (harmonized)"
+Albumin,LBXSAL,4.288,4.079,4.269
+Alkaline phosphatase (ALP),LBXSAPSI,80.3,90.6,82.5
+Aspartate aminotransferase (AST),LBXSASSI,25.7,21.8,25.9
+Alanine aminotransferase (ALT),LBXSATSI,24.4,21.4,24.4
+Blood urea nitrogen,LBXSBU,13.1,14.6,15.1
+Total cholesterol,LBXSCH,187.2,183.2,189.5
+Creatinine,LBXSCR,0.868,0.875,0.850
+Gamma-glutamyl transferase (GGT),LBXSGTSI,26.8,29.7,26.2
+Iron,LBXSIR,83.8,87.3,80.8
+Lactate dehydrogenase (LDH),LBXSLDSI,130.6,159.7,138.9
+Triglycerides,LBXSTR,145.1,137.4,125.7
+Uric acid (label),LBXSUA,5.380,5.402,5.269
+Globulin,LBXSGB,2.885,3.087,2.896

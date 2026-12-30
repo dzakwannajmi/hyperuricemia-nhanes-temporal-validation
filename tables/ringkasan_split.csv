@@ -1,0 +1,4 @@
+skema,n_latih,n_uji,siklus_uji,prevalensi_latih_persen,prevalensi_uji_persen,selisih_poin,sua_rata_latih,sua_rata_uji,usia_rata_latih,usia_rata_uji
+temporal,25174,4614,J,19.17,15.8,-3.37,5.4,5.28,48.8,50.69
+acak,23830,5958,EFGHIJ,18.64,18.65,0.0,5.38,5.38,49.09,49.09
+acak_EI,20139,5035,EFGHI,19.17,19.17,-0.0,5.4,5.42,48.74,49.03

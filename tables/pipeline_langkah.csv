@@ -1,0 +1,4 @@
+cabang,kolom_masuk,langkah,contoh
+num_log,3,median -> log1p,"LBXSCR, BMXBMI, BMXWAIST"
+num,165,median,"ALQ130, BMDSTATS, BMIHT, BMIWT, BMXARMC ..."
+kat,5,modus -> one-hot (min_frequency=50),"DMDCITZN, DMDEDUC2, DMDMARTL, RIAGENDR, RIDRETH1"

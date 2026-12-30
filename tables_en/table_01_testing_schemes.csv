@@ -1,0 +1,4 @@
+﻿Scheme,Training data,Training n,Training prevalence (%),Test data,Test n,Test prevalence (%)
+Temporal,Cycles E-I (2007-2016),"25,174",19.17,Cycle J (2017-2018),"4,614",15.80
+Random (all cycles),80% of cycles E-J,"23,830",18.64,20% of cycles E-J,"5,958",18.65
+Random (within E-I),80% of cycles E-I,"20,139",19.17,20% of cycles E-I,"5,035",19.17

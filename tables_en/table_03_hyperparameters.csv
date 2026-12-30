@@ -1,0 +1,9 @@
+﻿Model,Settings
+Logistic regression,Standardized features; L2 penalty with C = 1; lbfgs solver; max_iter = 2000
+Gaussian naive Bayes,Library defaults (var_smoothing = 1e-9)
+AdaBoost,100 decision stumps; learning rate = 1
+Random forest,200 trees; no depth limit; square root of the number of features per split
+XGBoost,200 trees; histogram method; learning rate = 0.3; maximum depth = 6; L2 regularization = 1
+LightGBM,200 trees; learning rate = 0.1; 31 leaves; minimum 20 samples per leaf
+Stacking,"XGBoost, LightGBM, and random forest as above; logistic regression meta-learner; 3-fold out-of-fold probabilities"
+SVM (RBF),Standardized features; RBF kernel; C = 1; gamma = scale; probabilities from Platt scaling with 3 folds
