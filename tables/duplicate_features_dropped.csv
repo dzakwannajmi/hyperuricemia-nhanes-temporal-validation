@@ -1,0 +1,15 @@
+kept,drop_candidate,reason,test,n_pairs,test_value,decision
+LBDHDD,LBDHDDSI,SI unit variant,Pearson >= 0.999,25171,0.999977,DROPPED
+LBXSAL,LBDSALSI,SI unit variant,Pearson >= 0.999,25173,1.0,DROPPED
+LBXSBU,LBDSBUSI,SI unit variant,Pearson >= 0.999,25172,0.999999,DROPPED
+LBXSCA,LBDSCASI,SI unit variant,Pearson >= 0.999,25151,1.0,DROPPED
+LBXSCH,LBDSCHSI,SI unit variant,Pearson >= 0.999,25174,1.0,DROPPED
+LBXSCR,LBDSCRSI,SI unit variant,Pearson >= 0.999,25171,1.0,DROPPED
+LBXSGB,LBDSGBSI,SI unit variant,Pearson >= 0.999,25132,1.0,DROPPED
+LBXSGL,LBDSGLSI,SI unit variant,Pearson >= 0.999,25174,0.999999,DROPPED
+LBXSIR,LBDSIRSI,SI unit variant,Pearson >= 0.999,25143,0.99999,DROPPED
+LBXSPH,LBDSPHSI,SI unit variant,Pearson >= 0.999,25169,0.999999,DROPPED
+LBXSTB,LBDSTBSI,SI unit variant,Pearson >= 0.999,25157,1.0,DROPPED
+LBXSTP,LBDSTPSI,SI unit variant,Pearson >= 0.999,25133,1.0,DROPPED
+LBXSTR,LBDSTRSI,SI unit variant,Pearson >= 0.999,25162,1.0,DROPPED
+RIDAGEYR,RIDAGEMN,age in months vs years,median |months - 12*years| (months),9852,6.0,DROPPED

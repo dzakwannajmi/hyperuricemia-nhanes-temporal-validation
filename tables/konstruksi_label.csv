@@ -1,9 +1,0 @@
-tahap,jumlah,jenis
-Semua peserta NHANES 2007-2018,59842,masuk
-Usia di bawah 20 tahun,25072,keluar
-Tanpa nilai asam urat,3501,keluar
-Berlabel,31269,sisa
-Pernah didiagnosis gout (MCQ160N = 1),1481,keluar
-SAMPEL FINAL,29788,sisa
-"Hiperurisemia, alat disetarakan (HUA = 1)",5554,hasil
-"Hiperurisemia, data mentah (HUA_MENTAH = 1)",5758,pembanding

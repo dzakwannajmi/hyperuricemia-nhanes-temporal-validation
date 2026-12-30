@@ -1,0 +1,174 @@
+feature,mean_abs_shap,rank,label_cdc
+LBXSCR,0.5621749065894368,1,"Creatinine, refrigerated serum (mg/dL)"
+BMXWAIST,0.31853497248181495,2,Waist Circumference (cm)
+BMXBMI,0.21935566810780707,3,Body Mass Index (kg/m**2)
+LBXSGTSI,0.21772832312584184,4,Gamma Glutamyl Transferase (GGT) (IU/L)
+LBXSTB,0.18527535588911942,5,Total Bilirubin (mg/dL)
+LBXSTR,0.1852278130130017,6,"Triglycerides, refrig serum (mg/dL)"
+RIAGENDR,0.1657102082457121,7,Gender
+LBXSBU,0.13439881763754558,8,Blood Urea Nitrogen (mg/dL)
+BPQ020,0.13077866102050661,9,Ever told you had high blood pressure
+LBXSTP,0.12658067342039617,10,Total Protein (g/dL)
+RIDRETH1,0.11943839395961683,11,Race/Hispanic origin
+LBXSC3SI,0.10577385380012504,12,Bicarbonate (mmol/L)
+LBDHDD,0.09717672928025457,13,Direct HDL-Cholesterol (mg/dL)
+LBXSGL,0.09577504335969353,14,"Glucose, refrigerated serum (mg/dL)"
+RIDAGEYR,0.08955399594697165,15,Age in years at screening
+LBXSGB,0.08546339489149035,16,Globulin (g/dL)
+BMXHT,0.07467332600635804,17,Standing Height (cm)
+BMXWT,0.06655878728134107,18,Weight (kg)
+LBXSASSI,0.0647302586785147,19,Aspartate Aminotransferase (AST) (U/L)
+LBXSCLSI,0.06205115049354857,20,Chloride (mmol/L)
+LBXSCA,0.05955346424658974,21,Total Calcium (mg/dL)
+LBXSOSSI,0.05778083421111666,22,Osmolality (mmol/Kg)
+LBXSCH,0.05153503445800457,23,"Cholesterol, refrigerated serum (mg/dL)"
+LBXSKSI,0.045651407748169136,24,Potassium (mmol/L)
+BPXSY_MEAN,0.04400874191240718,25,
+BMXLEG,0.04400374206551931,26,Upper Leg Length (cm)
+LBXSATSI,0.03941775483778583,27,Alanine Aminotransferase (ALT) (U/L)
+LBXSAPSI,0.03784488386090698,28,Alkaline Phosphatase (ALP) (IU/L)
+LBXSLDSI,0.036527557340720364,29,Lactate Dehydrogenase (LDH) (IU/L)
+LBXSIR,0.03635260457299119,30,"Iron, refrigerated serum (ug/dL)"
+ALQ130,0.035981211676958884,31,Avg # alcohol drinks/day - past 12 mos
+RIDEXMON,0.03230069031431607,32,Six month time period
+LBXSNASI,0.03186505164729555,33,Sodium (mmol/L)
+MCQ080,0.02917911720061041,34,Doctor ever said you were overweight
+PAQ650,0.026144244787939495,35,Vigorous recreational activities
+BMXARMC,0.023853607058126967,36,Arm Circumference (cm)
+INDFMPIR,0.02366329315252143,37,Ratio of family income to poverty
+BPQ080,0.023410467034041944,38,Doctor told you - high cholesterol level
+LBXSAL,0.02320982622933387,39,"Albumin, refrigerated serum (g/dL)"
+BPXPLS,0.021951937895890613,40,60 sec. pulse (30 sec. pulse * 2)
+BPXDI_MEAN,0.021880998449760672,41,
+BMXARML,0.021516865087791114,42,Upper Arm Length (cm)
+SMQ050Q,0.020761878688109674,43,How long since quit smoking cigarettes
+PAQ670,0.019358036477283944,44,Days moderate recreational activities
+SIALANG,0.01911030053099779,45,Language of SP Interview
+DMDMARTL,0.0176232060300323,46,Marital status
+DMDHRGND,0.017396259520941783,47,HH ref person's gender
+LBXSPH,0.016490516488208477,48,Phosphorus (mg/dL)
+PAD660,0.015903430859634898,49,Minutes vigorous recreational activities
+DMDFMSIZ,0.014287240107432828,50,Total number of people in the Family
+BPD035,0.014273464255224242,51,Age told had hypertension
+PAD630,0.013801713697859336,52,Minutes moderate-intensity work
+PAD680,0.013669191473211278,53,Minutes sedentary activity
+BPXML1,0.012591435303192856,54,MIL: maximum inflation levels (mm Hg)
+PAQ640,0.012431548798415641,55,Number of days walk or bicycle
+MCQ300B,0.012002081177145681,56,Close relative had asthma?
+MCQ160B,0.01184441955562123,57,Ever told had congestive heart failure
+DMDEDUC2,0.011196016179179159,58,Education level - Adults 20+
+SMD057,0.011194953304483635,59,# cigarettes smoked per day when quit
+DMDYRSUS,0.010976213680082936,60,Length of time in US
+BPQ070,0.00919756047028535,61,When blood cholesterol last checked
+KIQ480,0.008695712815601143,62,How many times urinate in night?
+SMD030,0.008376155153057549,63,Age started smoking cigarettes regularly
+DIQ180,0.008237573568165452,64,Had blood tested past three years
+DMDHHSIZ,0.008144607923511236,65,Total number of people in the Household
+PAQ665,0.008134876671553107,66,Moderate recreational activities
+INDHHIN2,0.00811516117530968,67,Annual household income
+DIQ230,0.007930471979693727,68,How long ago saw a diabetes specialist
+PAD675,0.007847854882431126,69,Minutes moderate recreational activities
+PAD615,0.007703285069702908,70,Minutes vigorous-intensity work
+DID040,0.00740337537680803,71,Age when first told you had diabetes
+MCQ025,0.007289157828057645,72,Age when first had asthma
+SMD100TR,0.007114563744228158,73,FTC Tar Content
+PAQ625,0.007072179990582028,74,Number of days moderate work
+SMQ040,0.006474566959461094,75,Do you now smoke cigarettes?
+BPQ060,0.006205434235016172,76,Ever had blood cholesterol checked
+MCQ160M,0.005538985537526675,77,Ever told you had thyroid problem
+BMDSTATS,0.0055316963834680846,78,Body Measures Component Status Code
+SMD100NI,0.005523771077237595,79,FTC Nicotine Content
+MCQ300C,0.005470502865489913,80,Close relative had diabetes?
+SMD650,0.005419114727594554,81,Avg # cigarettes/day during past 30 days
+MCQ300A,0.005394855005251595,82,Close relative had heart attack?
+INDFMIN2,0.005044665969207856,83,Annual family income
+KIQ025,0.005043303806696994,84,Received dialysis in past 12 months?
+PAQ610,0.004660227699992456,85,Number of days vigorous work
+DMDCITZN,0.004220084575941258,86,Citizenship status
+SMD641,0.0040330369750711335,87,# days smoked cigs during past 30 days
+BPQ090D,0.003743021162663205,88,Told to take prescriptn for cholesterol
+PEASCCT1,0.003713809178650863,89,Blood Pressure Comment
+MCQ160K,0.0035743930004380597,90,Ever told you had chronic bronchitis
+SMD093,0.003508234095594085,91,May I please see the pack of cigarettes
+KIQ005,0.0034689242921583795,92,How often have urinary leakage?
+PAD645,0.0032020442714195763,93,Minutes walk/bicycle for transportation
+DIQ010,0.0031396192141250026,94,Doctor told you have diabetes
+MCQ160A,0.003083230461874658,95,Doctor ever said you had arthritis
+MCQ053,0.002970545548870069,96,Taking treatment for anemia/past 3 mos
+DID260,0.002916584676681327,97,How often check blood for glucose/sugar
+MCQ010,0.0026948628378287206,98,Ever been told you have asthma
+DID250,0.0026932509205379812,99,Past year how many times seen doctor
+KIQ044,0.0026371755950581237,100,Urinated before reaching the toilet?
+PAQ655,0.0025559314795870107,101,Days vigorous recreational activities
+SMQ050U,0.002499638221856533,102,Unit of measure (day/week/month/year)
+MCQ160L,0.0023685304076076046,103,Ever told you had any liver condition
+PAQ620,0.002326751437919703,104,Moderate work activity
+MCQ040,0.0023189457081525706,105,Had asthma attack in past year
+BPQ050A,0.0022671838135214987,106,Now taking prescribed medicine for HBP
+DID060,0.0022336609736206634,107,How long taking insulin
+BPQ040A,0.002219095514718512,108,Taking prescription for hypertension
+MCQ230A,0.0021916383069868297,109,1st cancer - what kind was it?
+RIDEXPRG,0.001977254494744573,110,Pregnancy status at exam
+PAQ605,0.0019690415648226317,111,Vigorous work activity
+DID350,0.0019185283013525855,112,How often do you check your feet
+PAQ635,0.001799913543944658,113,Walk or bicycle
+DIQ170,0.0017816843667317263,114,Ever told have health risk for diabetes
+MIALANG,0.0017249666061059808,115,Language of MEC Interview
+BPXPULS,0.0016405657136920454,116,Pulse regular or irregular?
+KIQ450,0.0016284218473377285,117,How frequently does this occur?
+DIQ160,0.001588459331020221,118,Ever told you have prediabetes
+KIQ430,0.0015723490840355637,119,How frequently does this occur?
+SMD100CO,0.001572332122515602,120,FTC Carbon Monoxide Content
+SMD100LN,0.0015656283902594464,121,Cigarette Length
+BPXSY_N,0.0015482488947009773,122,
+KIQ050,0.0014648218299715865,123,How much did urine leakage bother you?
+KIQ026,0.0014247563351699288,124,Ever had kidney stones?
+BPXPTY,0.0014133308886598553,125,Pulse type
+MCQ160C,0.0014065071586495403,126,Ever told you had coronary heart disease
+SMQ020,0.0013935621942751928,127,Smoked at least 100 cigarettes in life
+BPAEN2,0.001367808731014033,128,Enhancement used second reading
+MCQ160E,0.0011474836246903905,129,Ever told you had heart attack
+MCQ230B,0.001104443318001365,130,2nd cancer - what kind was it?
+KIQ010,0.0010971171150915434,131,How much urine lose each time?
+BPQ030,0.0010727429599281405,132,Told had high blood pressure - 2+ times
+SMD100MN,0.001051465314239404,133,Cigarette Menthol indicator
+KIQ052,0.001021458958975256,134,How much were daily activities affected?
+BPACSZ,0.000982500311047675,135,Coded cuff size
+KIQ470,0.0009729203132325257,136,How frequently does this occur?
+MIAINTRP,0.0009530321218721535,137,Interpreter used in MEC Interview?
+DIQ260U,0.0009046934493668177,138,Unit of measure (day/week/month/year)
+BPQ100D,0.0008980067631724241,139,Now taking prescribed medicine
+FIAINTRP,0.0008887206515908901,140,Interpreter used in Family Interview?
+DIQ360,0.0008835947217910817,141,Last time had pupils dilated for exam
+MCQ160G,0.0008234167530498313,142,Ever told you had emphysema
+SIAINTRP,0.0007903498354921618,143,Interpreter used in SP Interview?
+MCQ092,0.0007739274668930826,144,Ever receive blood transfusion
+MCQ220,0.0007326306874406016,145,Ever told you had cancer or malignancy
+SMD100FL,0.0007263548284696258,146,Cigarette Filter type
+KIQ042,0.0006903421823042231,147,Leak urine during physical activities?
+BPAEN3,0.0006863567903141281,148,Enhancement used third reading
+MCQ170L,0.0005511925812736245,149,Do you still have a liver condition
+MCQ160D,0.0005153075134954273,150,Ever told you had angina/angina pectoris
+MCQ160F,0.00043270699357170477,151,Ever told you had a stroke
+KIQ046,0.00038584945373874526,152,Leak urine during nonphysical activities
+SMQ670,0.0003766809422119289,153,Tried to quit smoking
+DIQ050,0.00036856846691363037,154,Taking insulin now
+DIQ350U,0.00033301809553187774,155,Unit of measure (day/week/month/year)
+BPAEN4,0.00031599377600133755,156,Enhancement used fourth reading
+BPAARM,0.00028558968168845817,157,Arm selected
+DIQ240,0.00025500064555654807,158,Is there one Dr you see for diabetes
+MCQ170M,0.00020816409485363294,159,Do you still have thyroid problem
+MCQ035,0.0001884613437483515,160,Still have asthma
+DIQ080,0.0,161,Diabetes affected eyes/had retinopathy
+DIQ060U,0.0,162,Unit of measure (month/year)
+MIAPROXY,0.0,163,Proxy used in MEC Interview?
+FIALANG,0.0,164,Language of Family Interview
+FIAPROXY,0.0,165,Proxy used in Family Interview?
+KIQ022,0.0,166,Ever told you had weak/failing kidneys?
+SIAPROXY,0.0,167,Proxy used in SP Interview?
+BPAEN1,0.0,168,Enhancement used first reading
+BMIHT,0.0,169,Standing Height Comment
+MCQ050,0.0,170,Emergency care visit for asthma/past yr
+MCQ170K,0.0,171,Do you still have chronic bronchitis
+MCQ230C,0.0,172,3rd cancer - what kind was it?
+BMIWT,0.0,173,Weight Comment

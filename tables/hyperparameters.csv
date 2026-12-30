@@ -1,0 +1,9 @@
+model,name,settings
+LR,Logistic regression,"standardized features; L2 penalty, C = 1 (default); lbfgs solver; max_iter = 2000"
+GNB,Gaussian naive Bayes,library defaults (var_smoothing = 1e-9)
+AB,AdaBoost,100 one-level trees; learning_rate = 1 (default)
+RF,Random forest,200 trees; no depth limit; max_features = square root of the number of features (default)
+XGB,XGBoost,200 trees; tree_method = hist; learning_rate = 0.3; max_depth = 6; reg_lambda = 1 (default)
+LGB,LightGBM,200 trees; learning_rate = 0.1; num_leaves = 31; min_child_samples = 20 (default)
+STACK,Stacking,"XGB + LGB + RF as above, combined by logistic regression; base probabilities from 3 folds"
+SVM,"SVM, RBF kernel","standardized features; C = 1, gamma = scale (default); probabilities from the Platt method, 3 folds"

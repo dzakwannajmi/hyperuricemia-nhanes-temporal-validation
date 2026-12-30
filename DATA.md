@@ -1,55 +1,55 @@
 # Data
 
-## Sumber
+## Source
 
-Data diambil dari [NHANES](https://wwwn.cdc.gov/nchs/nhanes/), survei kesehatan Amerika Serikat yang terbuka untuk umum. Data mentah tidak disimpan di repositori ini. Notebook mengunduhnya ke `Dataset/NHANES/` (72 berkas `.xpt`, sekitar 157 MB).
+The data come from [NHANES](https://wwwn.cdc.gov/nchs/nhanes/), a publicly available United States health survey. Raw data are not stored in this repository. The notebook downloads them to `Dataset/NHANES/` (72 `.xpt` files, about 157 MB).
 
-| Kode | Siklus | Dipakai untuk |
+| Code | Cycle | Used for |
 | --- | --- | --- |
-| E, F, G, H, I | 2007–2008 sampai 2015–2016 | data latih |
-| J | 2017–2018 | uji temporal |
+| E, F, G, H, I | 2007–2008 to 2015–2016 | training data |
+| J | 2017–2018 | temporal test |
 
-Setiap siklus memakai 12 komponen: `DEMO`, `BIOPRO`, `HDL`, `BMX`, `BPX`, `ALQ`, `BPQ`, `DIQ`, `KIQ_U`, `MCQ`, `PAQ`, dan `SMQ`.
+Each cycle uses 12 components: `DEMO`, `BIOPRO`, `HDL`, `BMX`, `BPX`, `ALQ`, `BPQ`, `DIQ`, `KIQ_U`, `MCQ`, `PAQ`, and `SMQ`.
 
-Alamat unduhannya berpola `https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/<tahun awal>/DataFiles/<KOMPONEN>_<KODE>.xpt`.
+Download addresses follow the pattern `https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/<first year>/DataFiles/<COMPONENT>_<CODE>.xpt`.
 
-## Peserta
+## Participants
 
-| Tahap | Jumlah |
+| Stage | Count |
 | --- | --- |
-| Semua peserta 2007–2018 | 59.842 |
-| Berusia 20 tahun ke atas | 34.770 |
-| Memiliki nilai asam urat serum | 31.269 |
-| Dikeluarkan karena riwayat gout | 1.481 |
-| **Sampel akhir** | **29.788** |
-| Hiperurisemia | 5.554 (18,65%) |
+| All participants 2007–2018 | 59,842 |
+| Aged 20 years or older | 34,770 |
+| With a serum uric acid value | 31,269 |
+| Excluded because of a history of gout | 1,481 |
+| **Final sample** | **29,788** |
+| Hyperuricemia | 5,554 (18.65%) |
 
-Rincian per siklus ada di [`tables/alur_peserta.csv`](tables/alur_peserta.csv).
+Counts per cycle are in [`tables/participant_flow.csv`](tables/participant_flow.csv).
 
 ## Label
 
-Hiperurisemia berarti asam urat serum ≥ 7 mg/dL pada pria atau ≥ 6 mg/dL pada wanita. Definisi dengan tanda `>` diuji dalam analisis sensitivitas.
+Hyperuricemia means serum uric acid ≥ 7 mg/dL in men or ≥ 6 mg/dL in women. The definition with `>` is tested in the sensitivity analyses.
 
-## Penyetaraan alat laboratorium
+## Laboratory instrument harmonization
 
-Laboratorium biokimia NHANES berpindah dari Beckman DxC 660i ke Roche Cobas 6000 pada siklus J. Nilai siklus J dikembalikan ke skala alat lama dengan persamaan dari [dokumentasi BIOPRO_J](https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BIOPRO_J.htm). `x` adalah nilai yang dilaporkan pada siklus J.
+The NHANES biochemistry laboratory moved from the Beckman DxC 660i to the Roche Cobas 6000 in cycle J. Cycle J values are converted back to the old instrument's scale with the equations in the [BIOPRO_J documentation](https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BIOPRO_J.htm). `x` is the value reported in cycle J.
 
-| Analit | Kolom | Persamaan |
+| Analyte | Column | Equation |
 | --- | --- | --- |
-| Asam urat (label) | `LBXSUA` | 0.9323x + 0.2326 |
+| Uric acid (label) | `LBXSUA` | 0.9323x + 0.2326 |
 | Albumin | `LBXSAL` | 1.044x + 0.01128 |
-| Fosfatase alkali (ALP) | `LBXSAPSI` | 10^(1.001 log10(x) − 0.04294) |
+| Alkaline phosphatase (ALP) | `LBXSAPSI` | 10^(1.001 log10(x) − 0.04294) |
 | AST | `LBXSASSI` | 1.018x + 3.762 |
 | ALT | `LBXSATSI` | 1.013x + 2.688 |
-| Nitrogen urea darah | `LBXSBU` | 1.001x + 0.4488 |
-| Kolesterol total | `LBXSCH` | 1.046x − 2.203 |
-| Kreatinin | `LBXSCR` | 1.051x − 0.06945 |
+| Blood urea nitrogen | `LBXSBU` | 1.001x + 0.4488 |
+| Total cholesterol | `LBXSCH` | 1.046x − 2.203 |
+| Creatinine | `LBXSCR` | 1.051x − 0.06945 |
 | GGT | `LBXSGTSI` | 0.8042x + 2.363 |
-| Besi | `LBXSIR` | 0.9776x − 4.494 |
+| Iron | `LBXSIR` | 0.9776x − 4.494 |
 | LDH | `LBXSLDSI` | 0.8568x + 2.062 |
-| Trigliserida | `LBXSTR` | 0.9655x − 7.020 |
+| Triglycerides | `LBXSTR` | 0.9655x − 7.020 |
 
-- Asam urat hasil penyetaraan dibulatkan ke satu desimal.
-- Globulin dihitung ulang sebagai protein total dikurangi albumin.
-- Analit yang menurut CDC tidak perlu disesuaikan dibiarkan apa adanya.
-- Hasil dengan nilai mentah dan dengan arah penyetaraan sebaliknya ada di [`tables_en/table_S3_sensitivity.csv`](tables_en/table_S3_sensitivity.csv).
+- Harmonized uric acid is rounded to one decimal.
+- Globulin is recalculated as total protein minus albumin.
+- Analytes that need no adjustment according to CDC are left unchanged.
+- Results with raw values and with the opposite harmonization direction are in [`tables_article/table_S3_sensitivity.csv`](tables_article/table_S3_sensitivity.csv).

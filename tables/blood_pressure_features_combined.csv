@@ -1,0 +1,4 @@
+new_column,from,rule,n_available
+BPXSY_MEAN,"BPXSY1, BPXSY2, BPXSY3, BPXSY4",mean of available readings,28657
+BPXDI_MEAN,"BPXDI1, BPXDI2, BPXDI3, BPXDI4",mean of available readings,28657
+BPXSY_N,"BPXSY1, BPXSY2, BPXSY3, BPXSY4",number of available readings,29788
