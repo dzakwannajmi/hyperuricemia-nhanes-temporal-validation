@@ -1,0 +1,15 @@
+dipertahankan,kandidat_dibuang,alasan,uji,n_pasangan,nilai_uji,keputusan
+LBDHDD,LBDHDDSI,varian satuan SI,"Pearson >= 0,999",25171,0.999977,DIBUANG
+LBXSAL,LBDSALSI,varian satuan SI,"Pearson >= 0,999",25173,1.0,DIBUANG
+LBXSBU,LBDSBUSI,varian satuan SI,"Pearson >= 0,999",25172,0.999999,DIBUANG
+LBXSCA,LBDSCASI,varian satuan SI,"Pearson >= 0,999",25151,1.0,DIBUANG
+LBXSCH,LBDSCHSI,varian satuan SI,"Pearson >= 0,999",25174,1.0,DIBUANG
+LBXSCR,LBDSCRSI,varian satuan SI,"Pearson >= 0,999",25171,1.0,DIBUANG
+LBXSGB,LBDSGBSI,varian satuan SI,"Pearson >= 0,999",25132,1.0,DIBUANG
+LBXSGL,LBDSGLSI,varian satuan SI,"Pearson >= 0,999",25174,0.999999,DIBUANG
+LBXSIR,LBDSIRSI,varian satuan SI,"Pearson >= 0,999",25143,0.99999,DIBUANG
+LBXSPH,LBDSPHSI,varian satuan SI,"Pearson >= 0,999",25169,0.999999,DIBUANG
+LBXSTB,LBDSTBSI,varian satuan SI,"Pearson >= 0,999",25157,1.0,DIBUANG
+LBXSTP,LBDSTPSI,varian satuan SI,"Pearson >= 0,999",25133,1.0,DIBUANG
+LBXSTR,LBDSTRSI,varian satuan SI,"Pearson >= 0,999",25162,1.0,DIBUANG
+RIDAGEYR,RIDAGEMN,usia dalam bulan vs tahun,median |bulan - 12*tahun| (bulan),9852,6.0,DIBUANG

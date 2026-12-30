@@ -1,0 +1,2 @@
+uji,jumlah_blok,jumlah_model,statistik_chi2,derajat_bebas,p_value,W_kendall,kesimpulan
+Friedman,10,8,62.6667,7,4.420204004429952e-11,0.8952,ada perbedaan signifikan antar model

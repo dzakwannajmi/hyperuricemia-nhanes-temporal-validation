@@ -1,0 +1,11 @@
+lingkup,ukuran,rho_antar_siklus,rho_kelompok_acak,acak_min,acak_maks,acak_lebih_rendah
+10 variabel teratas,semua pasangan siklus,0.5806,0.6615,0.5386,0.7648,2/20
+10 variabel teratas,siklus J lawan siklus lain,0.6339,0.661,0.2873,0.7988,6/20
+15 variabel teratas,semua pasangan siklus,0.5045,0.6539,0.5769,0.7305,0/20
+15 variabel teratas,siklus J lawan siklus lain,0.5721,0.6415,0.4686,0.7643,4/20
+25 variabel teratas,semua pasangan siklus,0.5429,0.6309,0.557,0.6897,0/20
+25 variabel teratas,siklus J lawan siklus lain,0.5923,0.6215,0.5155,0.7388,6/20
+50 variabel teratas,semua pasangan siklus,0.7239,0.7562,0.714,0.7974,2/20
+50 variabel teratas,siklus J lawan siklus lain,0.7572,0.7538,0.671,0.8209,10/20
+semua variabel,semua pasangan siklus,0.829,0.8337,0.8225,0.8531,6/20
+semua variabel,siklus J lawan siklus lain,0.8182,0.8333,0.8121,0.8479,1/20

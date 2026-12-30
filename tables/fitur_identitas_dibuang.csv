@@ -1,0 +1,11 @@
+kolom,nilai_unik,contoh,alasan
+SMD100BR,400,"b'', b'PALL MALL LIGHT', b'MARLBORO LIGHT'",identitas/kode bebas -- bukan variabel klinis
+SMDUPCA,696,"b'', b'028200007841', b'012300000017'",identitas/kode bebas -- bukan variabel klinis
+SDDSRVYR,6,"5.0, 6.0, 7.0, 8.0, 9.0, 10.0",konstan di dalam siklus -- penanda waktu (kebocoran temporal)
+BMIARMC,1,1.0,hanya satu nilai di siklus latih -- tidak membawa informasi
+BMIARML,1,1.0,hanya satu nilai di siklus latih -- tidak membawa informasi
+BMILEG,1,1.0,hanya satu nilai di siklus latih -- tidak membawa informasi
+BMIWAIST,1,1.0,hanya satu nilai di siklus latih -- tidak membawa informasi
+MCQ230D,1,66.0,hanya satu nilai di siklus latih -- tidak membawa informasi
+RIDSTATR,1,2.0,hanya satu nilai di siklus latih -- tidak membawa informasi
+SMAQUEX2,1,1.0,hanya satu nilai di siklus latih -- tidak membawa informasi

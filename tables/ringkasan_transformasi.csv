@@ -1,0 +1,4 @@
+kolom,transformasi,kolom_baru,peran
+BMXBMI,kategori WHO (<25 / 25-30 / >=30),BMI_KATEGORI,deskriptif
+RIDAGEYR,kelompok usia (20-39 / 40-59 / 60+),USIA_KELOMPOK,deskriptif
+LBXSCR / BMXBMI / BMXWAIST,log1p -- dipindahkan ke pipeline (Bagian 10),(tidak disimpan),keputusan

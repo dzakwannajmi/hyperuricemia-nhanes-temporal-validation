@@ -1,0 +1,11 @@
+﻿Rank,Variable,NHANES code,Mean |SHAP|,"Rank when refitted per cycle, best to worst"
+1,Creatinine,LBXSCR,0.562,1
+2,Waist circumference,BMXWAIST,0.319,2–14
+3,Body mass index,BMXBMI,0.219,2–7
+4,Gamma-glutamyl transferase (GGT),LBXSGTSI,0.218,2–9
+5,Total bilirubin,LBXSTB,0.185,5–17
+6,Triglycerides,LBXSTR,0.185,3–13
+7,Sex,RIAGENDR,0.166,5–45
+8,Blood urea nitrogen,LBXSBU,0.134,4–12
+9,Self-reported high blood pressure,BPQ020,0.131,6–39
+10,Total protein,LBXSTP,0.127,7–37

@@ -1,0 +1,9 @@
+model,nama,pengaturan
+LR,Regresi logistik,"fitur distandarkan; penalti L2, C = 1 (bawaan); solver lbfgs; max_iter = 2000"
+GNB,Gaussian naive Bayes,bawaan pustaka (var_smoothing = 1e-9)
+AB,AdaBoost,100 pohon satu tingkat; learning_rate = 1 (bawaan)
+RF,Random forest,200 pohon; tanpa batas kedalaman; max_features = akar jumlah fitur (bawaan)
+XGB,XGBoost,"200 pohon; tree_method = hist; learning_rate = 0,3; max_depth = 6; reg_lambda = 1 (bawaan)"
+LGB,LightGBM,"200 pohon; learning_rate = 0,1; num_leaves = 31; min_child_samples = 20 (bawaan)"
+STACK,Stacking,"XGB + LGB + RF di atas, digabung regresi logistik; probabilitas dasar dari 3 lipatan"
+SVM,SVM kernel RBF,"fitur distandarkan; C = 1, gamma = scale (bawaan); probabilitas dengan metode Platt, 3 lipatan"
