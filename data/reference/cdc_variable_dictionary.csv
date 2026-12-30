@@ -1,0 +1,594 @@
+column,label_cdc,component,cycle,source
+AGQ030,Did SP have episode of hay fever/past yr,MCQ,HIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/MCQ_J.htm
+AIALANG,Language of ACASI Interview,DEMO,EF,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/DEMO_F.htm
+AIALANGA,Language of ACASI Interview,DEMO,GHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm
+ALQ101,Had at least 12 alcohol drinks/1 yr?,ALQ,EFGHI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/ALQ_I.htm
+ALQ110,Had at least 12 alcohol drinks/lifetime?,ALQ,EFGHI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/ALQ_I.htm
+ALQ111,Ever had a drink of any kind of alcohol,ALQ,J,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/ALQ_J.htm
+ALQ120Q,How often drink alcohol over past 12 mos,ALQ,EFGHI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/ALQ_I.htm
+ALQ120U,"# days drink alcohol per wk, mo, yr",ALQ,EFGHI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/ALQ_I.htm
+ALQ121,Past 12 mo how often have alcohol drink,ALQ,J,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/ALQ_J.htm
+ALQ130,Avg # alcohol drinks/day - past 12 mos,ALQ,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/ALQ_J.htm
+ALQ140Q,#days have 5 or more drinks/past 12 mos,ALQ,EF,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/ALQ_F.htm
+ALQ140U,"# days per week, month, year?",ALQ,EF,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/ALQ_F.htm
+ALQ141Q,# days have 4/5 drinks - past 12 mos,ALQ,GHI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/ALQ_I.htm
+ALQ141U,"# days per week, month, year?",ALQ,GHI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/ALQ_I.htm
+ALQ142,# days have 4 or 5 drinks/past 12 mos,ALQ,J,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/ALQ_J.htm
+ALQ150,Ever have 5 or more drinks every day?,ALQ,EF,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/ALQ_F.htm
+ALQ151,Ever have 4/5 or more drinks every day?,ALQ,GHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/ALQ_J.htm
+ALQ154,,ALQ,H,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/ALQ_H.htm
+ALQ155,How many years did you drink every day?,ALQ,G,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/ALQ_G.htm
+ALQ160,# days have 4/5 or more drinks in 2 hrs,ALQ,HI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/ALQ_I.htm
+ALQ170,Past 30 days # times 4-5 drinks on an oc,ALQ,J,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/ALQ_J.htm
+ALQ170CK,,ALQ,J,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/ALQ_J.htm
+ALQ270,# times 4-5 drinks in 2 hrs/past 12 mos,ALQ,J,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/ALQ_J.htm
+ALQ280,# times 8+ drinks in 1 day/past 12 mos,ALQ,J,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/ALQ_J.htm
+ALQ290,# times 12+ drinks in 1 day/past 12 mos,ALQ,J,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/ALQ_J.htm
+BMDAVSAD,Average Sagittal Abdominal Diameter (cm),BMX,GHI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/BMX_I.htm
+BMDBMIC,BMI Category - Children/Youth,BMX,GHI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/BMX_I.htm
+BMDSADCM,Sagittal Abdominal Diameter Comment,BMX,GHI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/BMX_I.htm
+BMDSTATS,Body Measures Component Status Code,BMX,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BMX_J.htm
+BMIARMC,Arm Circumference Comment,BMX,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BMX_J.htm
+BMIARML,Upper Arm Length Comment,BMX,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BMX_J.htm
+BMIHEAD,Head Circumference Comment,BMX,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BMX_J.htm
+BMIHIP,Hip Circumference Comment,BMX,J,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BMX_J.htm
+BMIHT,Standing Height Comment,BMX,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BMX_J.htm
+BMILEG,Upper Leg Length Comment,BMX,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BMX_J.htm
+BMIRECUM,Recumbent Length Comment,BMX,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BMX_J.htm
+BMISUB,Subscapular Skinfold Comment,BMX,EF,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/BMX_F.htm
+BMITRI,Triceps Skinfold Comment,BMX,EF,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/BMX_F.htm
+BMIWAIST,Waist Circumference Comment,BMX,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BMX_J.htm
+BMIWT,Weight Comment,BMX,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BMX_J.htm
+BMXARMC,Arm Circumference (cm),BMX,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BMX_J.htm
+BMXARML,Upper Arm Length (cm),BMX,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BMX_J.htm
+BMXBMI,Body Mass Index (kg/m**2),BMX,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BMX_J.htm
+BMXHEAD,Head Circumference (cm),BMX,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BMX_J.htm
+BMXHIP,Hip Circumference (cm),BMX,J,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BMX_J.htm
+BMXHT,Standing Height (cm),BMX,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BMX_J.htm
+BMXLEG,Upper Leg Length (cm),BMX,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BMX_J.htm
+BMXRECUM,Recumbent Length (cm),BMX,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BMX_J.htm
+BMXSAD1,Sagittal Abdominal Diameter 1st (cm),BMX,GHI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/BMX_I.htm
+BMXSAD2,Sagittal Abdominal Diameter 2nd (cm),BMX,GHI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/BMX_I.htm
+BMXSAD3,Sagittal Abdominal Diameter 3rd (cm),BMX,GHI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/BMX_I.htm
+BMXSAD4,Sagittal Abdominal Diameter 4th (cm),BMX,GHI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/BMX_I.htm
+BMXSUB,Subscapular Skinfold (mm),BMX,EF,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/BMX_F.htm
+BMXTRI,Triceps Skinfold (mm),BMX,EF,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/BMX_F.htm
+BMXWAIST,Waist Circumference (cm),BMX,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BMX_J.htm
+BMXWT,Weight (kg),BMX,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BMX_J.htm
+BPAARM,Arm selected,BPX,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BPX_J.htm
+BPACSZ,Coded cuff size,BPX,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BPX_J.htm
+BPAEN1,Enhancement used first reading,BPX,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BPX_J.htm
+BPAEN2,Enhancement used second reading,BPX,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BPX_J.htm
+BPAEN3,Enhancement used third reading,BPX,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BPX_J.htm
+BPAEN4,Enhancement used fourth reading,BPX,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BPX_J.htm
+BPD035,Age told had hypertension,BPQ,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BPQ_J.htm
+BPD058,How often checked BP at home last 12 mos,BPQ,FGH,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/BPQ_H.htm
+BPQ020,Ever told you had high blood pressure,BPQ,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BPQ_J.htm
+BPQ030,Told had high blood pressure - 2+ times,BPQ,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BPQ_J.htm
+BPQ040A,Taking prescription for hypertension,BPQ,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BPQ_J.htm
+BPQ050A,Now taking prescribed medicine for HBP,BPQ,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BPQ_J.htm
+BPQ052,Told have Prehypertension,BPQ,E,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/BPQ_E.htm
+BPQ055,,BPQ,EFG,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/BPQ_G.htm
+BPQ056,Take blood pressure at home last 12 mos?,BPQ,FGH,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/BPQ_H.htm
+BPQ057,Borderline Hypertension,BPQ,EFG,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/BPQ_G.htm
+BPQ059,Doctor tell you to take BP at home?,BPQ,FGH,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/BPQ_H.htm
+BPQ060,Ever had blood cholesterol checked,BPQ,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BPQ_J.htm
+BPQ070,When blood cholesterol last checked,BPQ,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BPQ_J.htm
+BPQ080,Doctor told you - high cholesterol level,BPQ,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BPQ_J.htm
+BPQ090A,Told to eat less fat for cholesterol,BPQ,EF,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/BPQ_F.htm
+BPQ090B,Told to reduce weight for cholesterol,BPQ,EF,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/BPQ_F.htm
+BPQ090C,Told to exercise more for cholesterol,BPQ,EF,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/BPQ_F.htm
+BPQ090D,Told to take prescriptn for cholesterol,BPQ,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BPQ_J.htm
+BPQ095,,BPQ,EF,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/BPQ_F.htm
+BPQ100A,Now eating fewer high fat foods,BPQ,EF,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/BPQ_F.htm
+BPQ100B,Now controlling weight,BPQ,EF,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/BPQ_F.htm
+BPQ100C,Now increasing exercise,BPQ,EF,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/BPQ_F.htm
+BPQ100D,Now taking prescribed medicine,BPQ,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BPQ_J.htm
+BPQ150A,Had food in the past 30 minutes?,BPX,EFG,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/BPX_G.htm
+BPQ150B,Had alcohol in the past 30 minutes?,BPX,EFG,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/BPX_G.htm
+BPQ150C,Had coffee in the past 30 minutes?,BPX,EFG,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/BPX_G.htm
+BPQ150D,Had cigarettes in the past 30 minutes?,BPX,EFG,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/BPX_G.htm
+BPXCHR,60 sec HR (30 sec HR * 2),BPX,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BPX_J.htm
+BPXDI1,Diastolic: Blood pres (1st rdg) mm Hg,BPX,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BPX_J.htm
+BPXDI2,Diastolic: Blood pres (2nd rdg) mm Hg,BPX,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BPX_J.htm
+BPXDI3,Diastolic: Blood pres (3rd rdg) mm Hg,BPX,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BPX_J.htm
+BPXDI4,Diastolic: Blood pres (4th rdg) mm Hg,BPX,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BPX_J.htm
+BPXML1,MIL: maximum inflation levels (mm Hg),BPX,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BPX_J.htm
+BPXPLS,60 sec. pulse (30 sec. pulse * 2),BPX,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BPX_J.htm
+BPXPTY,Pulse type,BPX,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BPX_J.htm
+BPXPULS,Pulse regular or irregular?,BPX,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BPX_J.htm
+BPXSY1,Systolic: Blood pres (1st rdg) mm Hg,BPX,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BPX_J.htm
+BPXSY2,Systolic: Blood pres (2nd rdg) mm Hg,BPX,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BPX_J.htm
+BPXSY3,Systolic: Blood pres (3rd rdg) mm Hg,BPX,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BPX_J.htm
+BPXSY4,Systolic: Blood pres (4th rdg) mm Hg,BPX,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BPX_J.htm
+DID040,Age when first told you had diabetes,DIQ,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm
+DID060,How long taking insulin,DIQ,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm
+DID065,,DIQ,E,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/DIQ_E.htm
+DID070,Take diabetic pills to lower blood sugar,DIQ,E,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/DIQ_E.htm
+DID229,,DIQ,E,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/DIQ_E.htm
+DID250,Past year how many times seen doctor,DIQ,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm
+DID260,How often check blood for glucose/sugar,DIQ,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm
+DID270,Past year times checked for A1C,DIQ,E,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/DIQ_E.htm
+DID310D,What does Dr say DBP should be,DIQ,EGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm
+DID310S,What does Dr say SBP should be,DIQ,EGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm
+DID320,What was most recent LDL number,DIQ,EGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm
+DID330,What does Dr say LDL should be,DIQ,EGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm
+DID340,Past year times Dr check feet for sores,DIQ,E,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/DIQ_E.htm
+DID341,Past year times Dr check feet for sores,DIQ,FGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm
+DID350,How often do you check your feet,DIQ,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm
+DIQ010,Doctor told you have diabetes,DIQ,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm
+DIQ050,Taking insulin now,DIQ,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm
+DIQ060U,Unit of measure (month/year),DIQ,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm
+DIQ065,,DIQ,FGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm
+DIQ070,Take diabetic pills to lower blood sugar,DIQ,FGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm
+DIQ080,Diabetes affected eyes/had retinopathy,DIQ,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm
+DIQ159,,DIQ,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm
+DIQ160,Ever told you have prediabetes,DIQ,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm
+DIQ170,Ever told have health risk for diabetes,DIQ,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm
+DIQ172,Feel could be at risk for diabetes,DIQ,GHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm
+DIQ175A,Family history,DIQ,GHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm
+DIQ175B,Overweight,DIQ,GHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm
+DIQ175C,Age,DIQ,GHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm
+DIQ175D,Poor diet,DIQ,GHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm
+DIQ175E,Race,DIQ,GHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm
+DIQ175F,Had a baby weighed over 9 lbs. at birth,DIQ,GHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm
+DIQ175G,Lack of physical activity,DIQ,GHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm
+DIQ175H,High blood pressure,DIQ,GHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm
+DIQ175I,High blood sugar,DIQ,GHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm
+DIQ175J,High cholesterol,DIQ,GHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm
+DIQ175K,Hypoglycemic,DIQ,GHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm
+DIQ175L,Extreme hunger,DIQ,GHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm
+DIQ175M,Tingling/numbness in hands or feet,DIQ,GHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm
+DIQ175N,Blurred vision,DIQ,GHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm
+DIQ175O,Increased fatigue,DIQ,GHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm
+DIQ175P,Anyone could be at risk,DIQ,GHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm
+DIQ175Q,Doctor warning,DIQ,GHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm
+DIQ175R,"Other, specify",DIQ,GHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm
+DIQ175S,Gestational diabetes,DIQ,GHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm
+DIQ175T,Frequent urination,DIQ,GHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm
+DIQ175U,Thirst,DIQ,GHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm
+DIQ175V,Craving for sweet/eating a lot of sugar,DIQ,GHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm
+DIQ175W,Medication,DIQ,GHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm
+DIQ175X,Polycystic ovarian syndrome,DIQ,HIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm
+DIQ180,Had blood tested past three years,DIQ,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm
+DIQ190A,Past yr told control weight,DIQ,E,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/DIQ_E.htm
+DIQ190B,Past yr told increase physical activity,DIQ,E,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/DIQ_E.htm
+DIQ190C,Past yr told reduce fat/calories in diet,DIQ,E,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/DIQ_E.htm
+DIQ200A,Are you controlling weight,DIQ,E,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/DIQ_E.htm
+DIQ200B,Are you increasing physical activity,DIQ,E,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/DIQ_E.htm
+DIQ200C,Are you reducing fat/calories in diet,DIQ,E,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/DIQ_E.htm
+DIQ219,,DIQ,E,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/DIQ_E.htm
+DIQ220,When was your diabetes diagnosed,DIQ,E,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/DIQ_E.htm
+DIQ229,,DIQ,FGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm
+DIQ230,How long ago saw a diabetes specialist,DIQ,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm
+DIQ240,Is there one Dr you see for diabetes,DIQ,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm
+DIQ260U,Unit of measure (day/week/month/year),DIQ,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm
+DIQ275,Past year Dr checked for A1C,DIQ,GHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm
+DIQ280,What was your last A1C level,DIQ,EGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm
+DIQ290,What does Dr say A1C should be,DIQ,E,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/DIQ_E.htm
+DIQ291,What does Dr say A1C should be,DIQ,GHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm
+DIQ295,,DIQ,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm
+DIQ300D,What was your recent DBP,DIQ,EGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm
+DIQ300S,What was your recent SBP,DIQ,EGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm
+DIQ350U,Unit of measure (day/week/month/year),DIQ,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm
+DIQ360,Last time had pupils dilated for exam,DIQ,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm
+DMDBORN2,Country of Birth - Recode,DEMO,EF,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/DEMO_F.htm
+DMDBORN4,Country of birth,DEMO,GHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm
+DMDCITZN,Citizenship status,DEMO,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm
+DMDEDUC2,Education level - Adults 20+,DEMO,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm
+DMDEDUC3,Education level - Children/Youth 6-19,DEMO,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm
+DMDFMSIZ,Total number of people in the Family,DEMO,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm
+DMDHHSIZ,Total number of people in the Household,DEMO,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm
+DMDHHSZA,# of children 5 years or younger in HH,DEMO,GHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm
+DMDHHSZB,# of children 6-17 years old in HH,DEMO,GHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm
+DMDHHSZE,# of adults 60 years or older in HH,DEMO,GHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm
+DMDHRAGE,HH ref person's age in years,DEMO,EFGHI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/DEMO_I.htm
+DMDHRAGZ,HH ref person's age in years,DEMO,J,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm
+DMDHRBR2,HH Ref Person Country of Birth,DEMO,EF,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/DEMO_F.htm
+DMDHRBR4,HH ref person's country of birth,DEMO,GHI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/DEMO_I.htm
+DMDHREDU,HH ref person's education level,DEMO,EFGHI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/DEMO_I.htm
+DMDHREDZ,HH ref person's education level,DEMO,J,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm
+DMDHRGND,HH ref person's gender,DEMO,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm
+DMDHRMAR,HH ref person's marital status,DEMO,EFGHI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/DEMO_I.htm
+DMDHRMAZ,HH ref person's marital status,DEMO,J,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm
+DMDHSEDU,HH ref person's spouse's education level,DEMO,EFGHI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/DEMO_I.htm
+DMDHSEDZ,HH ref person's spouse's education level,DEMO,J,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm
+DMDMARTL,Marital status,DEMO,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm
+DMDSCHOL,Now attending school?,DEMO,EF,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/DEMO_F.htm
+DMDYRSUS,Length of time in US,DEMO,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm
+DMQADFC,Served in a foreign country,DEMO,GHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm
+DMQMILIT,Served in the US Armed Forces,DEMO,EF,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/DEMO_F.htm
+DMQMILIZ,Served active duty in US Armed Forces,DEMO,GHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm
+FIAINTRP,Interpreter used in Family Interview?,DEMO,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm
+FIALANG,Language of Family Interview,DEMO,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm
+FIAPROXY,Proxy used in Family Interview?,DEMO,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm
+INDFMIN2,Annual family income,DEMO,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm
+INDFMPIR,Ratio of family income to poverty,DEMO,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm
+INDHHIN2,Annual household income,DEMO,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm
+KID028,How many times passed a kidney stone?,KIQ_U,EFGH,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/KIQ_U_H.htm
+KIQ005,How often have urinary leakage?,KIQ_U,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/KIQ_U_J.htm
+KIQ010,How much urine lose each time?,KIQ_U,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/KIQ_U_J.htm
+KIQ022,Ever told you had weak/failing kidneys?,KIQ_U,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/KIQ_U_J.htm
+KIQ025,Received dialysis in past 12 months?,KIQ_U,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/KIQ_U_J.htm
+KIQ026,Ever had kidney stones?,KIQ_U,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/KIQ_U_J.htm
+KIQ029,Pass kidney stone in past 12 months?,KIQ_U,IJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/KIQ_U_J.htm
+KIQ042,Leak urine during physical activities?,KIQ_U,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/KIQ_U_J.htm
+KIQ044,Urinated before reaching the toilet?,KIQ_U,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/KIQ_U_J.htm
+KIQ046,Leak urine during nonphysical activities,KIQ_U,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/KIQ_U_J.htm
+KIQ048A,,KIQ_U,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/KIQ_U_J.htm
+KIQ050,How much did urine leakage bother you?,KIQ_U,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/KIQ_U_J.htm
+KIQ052,How much were daily activities affected?,KIQ_U,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/KIQ_U_J.htm
+KIQ430,How frequently does this occur?,KIQ_U,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/KIQ_U_J.htm
+KIQ450,How frequently does this occur?,KIQ_U,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/KIQ_U_J.htm
+KIQ470,How frequently does this occur?,KIQ_U,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/KIQ_U_J.htm
+KIQ480,How many times urinate in night?,KIQ_U,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/KIQ_U_J.htm
+LBDHDD,Direct HDL-Cholesterol (mg/dL),HDL,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/HDL_J.htm
+LBDHDDSI,Direct HDL-Cholesterol (mmol/L),HDL,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/HDL_J.htm
+LBDSALSI,"Albumin, refrigerated serum (g/L)",BIOPRO,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BIOPRO_J.htm
+LBDSATLC,ALT Comment Code,BIOPRO,J,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BIOPRO_J.htm
+LBDSBUSI,Blood Urea Nitrogen (mmol/L),BIOPRO,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BIOPRO_J.htm
+LBDSCASI,Total Calcium (mmol/L),BIOPRO,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BIOPRO_J.htm
+LBDSCHSI,"Cholesterol, refrigerated serum (mmol/L)",BIOPRO,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BIOPRO_J.htm
+LBDSCRSI,"Creatinine, refrigerated serum (umol/L)",BIOPRO,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BIOPRO_J.htm
+LBDSGBSI,Globulin (g/L),BIOPRO,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BIOPRO_J.htm
+LBDSGLSI,"Glucose, refrigerated serum (mmol/L)",BIOPRO,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BIOPRO_J.htm
+LBDSGTLC,GGT Comment Code,BIOPRO,J,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BIOPRO_J.htm
+LBDSIRSI,"Iron, refrigerated serum (umol/L)",BIOPRO,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BIOPRO_J.htm
+LBDSPHSI,Phosphorus (mmol/L),BIOPRO,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BIOPRO_J.htm
+LBDSTBLC,Total Bilirubin Comment Code,BIOPRO,J,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BIOPRO_J.htm
+LBDSTBSI,Total Bilirubin (umol/L),BIOPRO,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BIOPRO_J.htm
+LBDSTPSI,Total Protein (g/L),BIOPRO,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BIOPRO_J.htm
+LBDSTRSI,"Triglycerides, refrig serum (mmol/L)",BIOPRO,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BIOPRO_J.htm
+LBDSUASI,Uric acid (umol/L),BIOPRO,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BIOPRO_J.htm
+LBXSAL,"Albumin, refrigerated serum (g/dL)",BIOPRO,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BIOPRO_J.htm
+LBXSAPSI,Alkaline Phosphatase (ALP) (IU/L),BIOPRO,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BIOPRO_J.htm
+LBXSASSI,Aspartate Aminotransferase (AST) (U/L),BIOPRO,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BIOPRO_J.htm
+LBXSATSI,Alanine Aminotransferase (ALT) (U/L),BIOPRO,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BIOPRO_J.htm
+LBXSBU,Blood Urea Nitrogen (mg/dL),BIOPRO,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BIOPRO_J.htm
+LBXSC3SI,Bicarbonate (mmol/L),BIOPRO,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BIOPRO_J.htm
+LBXSCA,Total Calcium (mg/dL),BIOPRO,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BIOPRO_J.htm
+LBXSCH,"Cholesterol, refrigerated serum (mg/dL)",BIOPRO,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BIOPRO_J.htm
+LBXSCK,Creatine Phosphokinase (CPK) (IU/L),BIOPRO,GHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BIOPRO_J.htm
+LBXSCLSI,Chloride (mmol/L),BIOPRO,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BIOPRO_J.htm
+LBXSCR,"Creatinine, refrigerated serum (mg/dL)",BIOPRO,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BIOPRO_J.htm
+LBXSGB,Globulin (g/dL),BIOPRO,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BIOPRO_J.htm
+LBXSGL,"Glucose, refrigerated serum (mg/dL)",BIOPRO,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BIOPRO_J.htm
+LBXSGTSI,Gamma Glutamyl Transferase (GGT) (IU/L),BIOPRO,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BIOPRO_J.htm
+LBXSIR,"Iron, refrigerated serum (ug/dL)",BIOPRO,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BIOPRO_J.htm
+LBXSKSI,Potassium (mmol/L),BIOPRO,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BIOPRO_J.htm
+LBXSLDSI,Lactate Dehydrogenase (LDH) (IU/L),BIOPRO,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BIOPRO_J.htm
+LBXSNASI,Sodium (mmol/L),BIOPRO,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BIOPRO_J.htm
+LBXSOSSI,Osmolality (mmol/Kg),BIOPRO,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BIOPRO_J.htm
+LBXSPH,Phosphorus (mg/dL),BIOPRO,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BIOPRO_J.htm
+LBXSTB,Total Bilirubin (mg/dL),BIOPRO,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BIOPRO_J.htm
+LBXSTP,Total Protein (g/dL),BIOPRO,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BIOPRO_J.htm
+LBXSTR,"Triglycerides, refrig serum (mg/dL)",BIOPRO,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BIOPRO_J.htm
+LBXSUA,Uric acid (mg/dL),BIOPRO,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BIOPRO_J.htm
+MCD093,Year receive blood transfusion,MCQ,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/MCQ_J.htm
+MCD180A,Age when told you had arthritis,MCQ,J,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/MCQ_J.htm
+MCD180B,Age when told you had heart failure,MCQ,J,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/MCQ_J.htm
+MCD180C,Age when told had coronary heart disease,MCQ,J,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/MCQ_J.htm
+MCD180D,Age when told you had angina pectoris,MCQ,J,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/MCQ_J.htm
+MCD180E,Age when told you had heart attack,MCQ,J,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/MCQ_J.htm
+MCD180F,Age when told you had a stroke,MCQ,J,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/MCQ_J.htm
+MCD180G,Age when told you had emphysema,MCQ,J,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/MCQ_J.htm
+MCD180K,Age when told you had chronic bronchitis,MCQ,J,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/MCQ_J.htm
+MCD180L,Age when told you had a liver condition,MCQ,J,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/MCQ_J.htm
+MCD180M,Age when told you had thyroid problem,MCQ,J,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/MCQ_J.htm
+MCD180N,Age when told you had gout,MCQ,J,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/MCQ_J.htm
+MCD240A,Age 1st cancer (MCQ230a) diagnosed,MCQ,J,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/MCQ_J.htm
+MCD240B,Age 2nd cancer (MCQ230b) diagnosed,MCQ,J,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/MCQ_J.htm
+MCD240C,Age 3rd cancer (MCQ230c) diagnosed,MCQ,J,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/MCQ_J.htm
+MCD330,How long ago was last PSA test?,MCQ,E,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/MCQ_E.htm
+MCQ010,Ever been told you have asthma,MCQ,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/MCQ_J.htm
+MCQ025,Age when first had asthma,MCQ,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/MCQ_J.htm
+MCQ035,Still have asthma,MCQ,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/MCQ_J.htm
+MCQ040,Had asthma attack in past year,MCQ,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/MCQ_J.htm
+MCQ050,Emergency care visit for asthma/past yr,MCQ,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/MCQ_J.htm
+MCQ051,Dr. prescribed medication for asthma?,MCQ,EFG,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/MCQ_G.htm
+MCQ053,Taking treatment for anemia/past 3 mos,MCQ,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/MCQ_J.htm
+MCQ070,Ever been told you have psoriasis?,MCQ,FGH,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/MCQ_H.htm
+MCQ075,Degree of Psoriasis,MCQ,GH,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/MCQ_H.htm
+MCQ080,Doctor ever said you were overweight,MCQ,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/MCQ_J.htm
+MCQ082,Ever been told you have celiac disease?,MCQ,FGH,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/MCQ_H.htm
+MCQ084,Difficulties in thinking or remembering,MCQ,GH,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/MCQ_H.htm
+MCQ086,Are you on a gluten-free diet?,MCQ,FGH,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/MCQ_H.htm
+MCQ092,Ever receive blood transfusion,MCQ,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/MCQ_J.htm
+MCQ140,Trouble seeing even with glass/contacts,MCQ,EFG,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/MCQ_G.htm
+MCQ149,Menstrual periods started yet?,MCQ,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/MCQ_J.htm
+MCQ150G,School days missed from injury/illness,MCQ,E,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/MCQ_E.htm
+MCQ150Q,# school days missed from injury/illness,MCQ,E,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/MCQ_E.htm
+MCQ151,Age in years at first menstrual period,MCQ,HIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/MCQ_J.htm
+MCQ160A,Doctor ever said you had arthritis,MCQ,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/MCQ_J.htm
+MCQ160B,Ever told had congestive heart failure,MCQ,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/MCQ_J.htm
+MCQ160C,Ever told you had coronary heart disease,MCQ,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/MCQ_J.htm
+MCQ160D,Ever told you had angina/angina pectoris,MCQ,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/MCQ_J.htm
+MCQ160E,Ever told you had heart attack,MCQ,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/MCQ_J.htm
+MCQ160F,Ever told you had a stroke,MCQ,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/MCQ_J.htm
+MCQ160G,Ever told you had emphysema,MCQ,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/MCQ_J.htm
+MCQ160K,Ever told you had chronic bronchitis,MCQ,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/MCQ_J.htm
+MCQ160L,Ever told you had any liver condition,MCQ,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/MCQ_J.htm
+MCQ160M,Ever told you had thyroid problem,MCQ,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/MCQ_J.htm
+MCQ160N,Doctor ever told you that you had gout?,MCQ,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/MCQ_J.htm
+MCQ160O,Ever told you had COPD?,MCQ,HIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/MCQ_J.htm
+MCQ170K,Do you still have chronic bronchitis,MCQ,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/MCQ_J.htm
+MCQ170L,Do you still have a liver condition,MCQ,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/MCQ_J.htm
+MCQ170M,Do you still have thyroid problem,MCQ,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/MCQ_J.htm
+MCQ180A,Age when told you had arthritis,MCQ,EFGHI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/MCQ_I.htm
+MCQ180B,Age when told you had heart failure,MCQ,EFGHI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/MCQ_I.htm
+MCQ180C,Age when told had coronary heart disease,MCQ,EFGHI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/MCQ_I.htm
+MCQ180D,Age when told you had angina pectoris,MCQ,EFGHI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/MCQ_I.htm
+MCQ180E,Age when told you had heart attack,MCQ,EFGHI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/MCQ_I.htm
+MCQ180F,Age when told you had a stroke,MCQ,EFGHI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/MCQ_I.htm
+MCQ180G,Age when told you had emphysema,MCQ,EFGHI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/MCQ_I.htm
+MCQ180K,Age when told you had chronic bronchitis,MCQ,EFGHI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/MCQ_I.htm
+MCQ180L,Age when told you had a liver condition,MCQ,EFGHI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/MCQ_I.htm
+MCQ180M,Age when told you had thyroid problem,MCQ,EFGHI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/MCQ_I.htm
+MCQ180N,Age when told you had gout.,MCQ,EFGHI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/MCQ_I.htm
+MCQ190,Which type of arthritis,MCQ,E,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/MCQ_E.htm
+MCQ191,Which type of arthritis was it?,MCQ,F,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/MCQ_F.htm
+MCQ195,Which type of arthritis was it?,MCQ,GHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/MCQ_J.htm
+MCQ203,Ever been told you have jaundice?,MCQ,HIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/MCQ_J.htm
+MCQ206,Age when told you have jaundice?,MCQ,HIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/MCQ_J.htm
+MCQ220,Ever told you had cancer or malignancy,MCQ,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/MCQ_J.htm
+MCQ230A,1st cancer - what kind was it?,MCQ,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/MCQ_J.htm
+MCQ230B,2nd cancer - what kind was it?,MCQ,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/MCQ_J.htm
+MCQ230C,3rd cancer - what kind was it?,MCQ,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/MCQ_J.htm
+MCQ230D,More than 3 kinds of cancer,MCQ,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/MCQ_J.htm
+MCQ240A,Age when bladder cancer first diagnosed,MCQ,EFGHI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/MCQ_I.htm
+MCQ240AA,Age testicular cancer first diagnosed,MCQ,EFGHI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/MCQ_I.htm
+MCQ240B,Age when blood cancer first diagnosed,MCQ,EFGHI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/MCQ_I.htm
+MCQ240BB,Age when thyroid cancer first diagnosed,MCQ,EFGHI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/MCQ_I.htm
+MCQ240C,Age when bone cancer first diagnosed,MCQ,EFGHI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/MCQ_I.htm
+MCQ240CC,Age when uterine cancer first diagnosed,MCQ,EFGHI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/MCQ_I.htm
+MCQ240D,Age when brain cancer first diagnosed,MCQ,EFGHI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/MCQ_I.htm
+MCQ240DD,Age other type of cancer first diagnosed,MCQ,EFGHI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/MCQ_I.htm
+MCQ240DK,How old when cancer first diagnosed?,MCQ,EFGHI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/MCQ_I.htm
+MCQ240E,Age when breast cancer first diagnosed,MCQ,EFGHI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/MCQ_I.htm
+MCQ240F,Age when cervical cancer first diagnosed,MCQ,EFGHI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/MCQ_I.htm
+MCQ240G,Age when colon cancer first diagnosed,MCQ,EFGHI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/MCQ_I.htm
+MCQ240H,Age esophageal cancer first diagnosed,MCQ,EFGHI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/MCQ_I.htm
+MCQ240I,Age gallbladder cancer first diagnosed,MCQ,EFGHI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/MCQ_I.htm
+MCQ240J,Age when kidney cancer first diagnosed,MCQ,EFGHI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/MCQ_I.htm
+MCQ240K,Age larynx/windpipe cancer diagnosed,MCQ,EFGHI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/MCQ_I.htm
+MCQ240L,Age when leukemia first diagnosed,MCQ,EFGHI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/MCQ_I.htm
+MCQ240M,Age when liver cancer first diagnosed,MCQ,EFGHI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/MCQ_I.htm
+MCQ240N,Age when lung cancer first diagnosed,MCQ,EFGHI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/MCQ_I.htm
+MCQ240O,Age lymphoma/Hodgkins' diagnosed,MCQ,EFGHI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/MCQ_I.htm
+MCQ240P,Age when melanoma first diagnosed,MCQ,EFGHI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/MCQ_I.htm
+MCQ240Q,Age mouth\tongue\lip cancer diagnosed,MCQ,EFGHI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/MCQ_I.htm
+MCQ240R,Age nervous system cancer diagnosed,MCQ,EFGHI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/MCQ_I.htm
+MCQ240S,Age when ovarian cancer first diagnosed,MCQ,EFGHI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/MCQ_I.htm
+MCQ240T,Age pancreatic cancer first diagnosed,MCQ,EFGHI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/MCQ_I.htm
+MCQ240U,Age prostate cancer first diagnosed,MCQ,EFGHI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/MCQ_I.htm
+MCQ240V,Age when rectal cancer first diagnosed,MCQ,EFGHI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/MCQ_I.htm
+MCQ240W,Age non-melanoma skin cancer diagnosed,MCQ,EFGHI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/MCQ_I.htm
+MCQ240X,Age unknown skin cancer first diagnosed,MCQ,EFGHI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/MCQ_I.htm
+MCQ240Y,Age soft tissue cancer first diagnosed,MCQ,EFGHI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/MCQ_I.htm
+MCQ240Z,Age stomach cancer first diagnosed,MCQ,EFGHI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/MCQ_I.htm
+MCQ245A,Work days missed for illness/maternity,MCQ,E,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/MCQ_E.htm
+MCQ245B,# of workdays missed,MCQ,E,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/MCQ_E.htm
+MCQ265,Blood relative have/had prostate cancer,MCQ,E,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/MCQ_E.htm
+MCQ268A,Biological family members - father,MCQ,E,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/MCQ_E.htm
+MCQ268B,Biological family member-mother's father,MCQ,E,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/MCQ_E.htm
+MCQ268C,Biological family member-father's father,MCQ,E,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/MCQ_E.htm
+MCQ268D,Biological family member - brother,MCQ,E,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/MCQ_E.htm
+MCQ300A,Close relative had heart attack?,MCQ,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/MCQ_J.htm
+MCQ300B,Close relative had asthma?,MCQ,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/MCQ_J.htm
+MCQ300C,Close relative had diabetes?,MCQ,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/MCQ_J.htm
+MCQ310,Ever have blood test to check PSA?,MCQ,E,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/MCQ_E.htm
+MCQ320,Age when first had PSA test,MCQ,E,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/MCQ_E.htm
+MCQ340,How many PSA tests in past 5 years?,MCQ,E,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/MCQ_E.htm
+MCQ350,Ever told PSA test was not normal?,MCQ,E,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/MCQ_E.htm
+MCQ365A,Doctor told you to lose weight,MCQ,GHI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/MCQ_I.htm
+MCQ365B,Doctor told you to exercise,MCQ,GHI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/MCQ_I.htm
+MCQ365C,Doctor told you to reduce salt in diet,MCQ,GHI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/MCQ_I.htm
+MCQ365D,Doctor told you to reduce fat/calories,MCQ,GHI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/MCQ_I.htm
+MCQ366A,Doctor told you to control/lose weight,MCQ,J,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/MCQ_J.htm
+MCQ366B,Doctor told you to exercise,MCQ,J,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/MCQ_J.htm
+MCQ366C,Doctor told you to reduce salt in diet,MCQ,J,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/MCQ_J.htm
+MCQ366D,Doctor told you to reduce fat/calories,MCQ,J,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/MCQ_J.htm
+MCQ370A,Are you now controlling or losing weight,MCQ,GHI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/MCQ_I.htm
+MCQ370B,Are you now increasing exercise,MCQ,GHI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/MCQ_I.htm
+MCQ370C,Are you now reducing salt in diet,MCQ,GHI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/MCQ_I.htm
+MCQ370D,Are you now reducing fat in diet,MCQ,GHI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/MCQ_I.htm
+MCQ371A,Are you now controlling or losing weight,MCQ,J,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/MCQ_J.htm
+MCQ371B,Are you now increasing exercise,MCQ,J,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/MCQ_J.htm
+MCQ371C,Are you now reducing salt in diet,MCQ,J,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/MCQ_J.htm
+MCQ371D,Are you now reducing fat in diet,MCQ,J,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/MCQ_J.htm
+MCQ380,"Past 7 days, had trouble remembering",MCQ,GH,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/MCQ_H.htm
+MCQ500,Ever told you had any liver condition,MCQ,J,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/MCQ_J.htm
+MCQ510A,Liver condition: Fatty liver,MCQ,J,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/MCQ_J.htm
+MCQ510B,Liver condition: Liver fibrosis,MCQ,J,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/MCQ_J.htm
+MCQ510C,Liver condition: Liver cirrhosis,MCQ,J,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/MCQ_J.htm
+MCQ510D,Liver condition: Viral hepatitis,MCQ,J,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/MCQ_J.htm
+MCQ510E,Liver condition: Autoimmune hepatitis,MCQ,J,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/MCQ_J.htm
+MCQ510F,Liver condition: Other liver disease,MCQ,J,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/MCQ_J.htm
+MCQ515,,MCQ,J,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/MCQ_J.htm
+MCQ520,Abdominal pain during past 12 months?,MCQ,J,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/MCQ_J.htm
+MCQ530,Where was the most uncomfortable pain,MCQ,J,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/MCQ_J.htm
+MCQ540,Ever seen a DR about this pain,MCQ,J,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/MCQ_J.htm
+MCQ550,Has DR ever said you have gallstones,MCQ,J,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/MCQ_J.htm
+MCQ560,Ever had gallbladder surgery?,MCQ,J,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/MCQ_J.htm
+MCQ570,Age when 1st had gallbladder surgery?,MCQ,J,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/MCQ_J.htm
+MIAINTRP,Interpreter used in MEC Interview?,DEMO,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm
+MIALANG,Language of MEC Interview,DEMO,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm
+MIAPROXY,Proxy used in MEC Interview?,DEMO,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm
+OSQ230,Any metal objects inside your body?,MCQ,IJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/MCQ_J.htm
+PAAQUEX,Questionnaire source flag for weighting,PAQ,EFGH,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/PAQ_H.htm
+PAD590,Hours watch TV or videos past 30 days,PAQ,EF,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/PAQ_F.htm
+PAD600,Hours use computer past 30 days,PAQ,EF,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/PAQ_F.htm
+PAD615,Minutes vigorous-intensity work,PAQ,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/PAQ_J.htm
+PAD630,Minutes moderate-intensity work,PAQ,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/PAQ_J.htm
+PAD645,Minutes walk/bicycle for transportation,PAQ,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/PAQ_J.htm
+PAD660,Minutes vigorous recreational activities,PAQ,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/PAQ_J.htm
+PAD675,Minutes moderate recreational activities,PAQ,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/PAQ_J.htm
+PAD680,Minutes sedentary activity,PAQ,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/PAQ_J.htm
+PAD733,Minutes play active video games,PAQ,HI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/PAQ_I.htm
+PAQ560,Times per week play or exercise hard,PAQ,E,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/PAQ_E.htm
+PAQ605,Vigorous work activity,PAQ,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/PAQ_J.htm
+PAQ610,Number of days vigorous work,PAQ,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/PAQ_J.htm
+PAQ620,Moderate work activity,PAQ,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/PAQ_J.htm
+PAQ625,Number of days moderate work,PAQ,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/PAQ_J.htm
+PAQ635,Walk or bicycle,PAQ,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/PAQ_J.htm
+PAQ640,Number of days walk or bicycle,PAQ,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/PAQ_J.htm
+PAQ650,Vigorous recreational activities,PAQ,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/PAQ_J.htm
+PAQ655,Days vigorous recreational activities,PAQ,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/PAQ_J.htm
+PAQ665,Moderate recreational activities,PAQ,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/PAQ_J.htm
+PAQ670,Days moderate recreational activities,PAQ,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/PAQ_J.htm
+PAQ677,Past wk # days cardiovascular exercise,PAQ,HI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/PAQ_I.htm
+PAQ678,Past wk # days strengthened muscles,PAQ,HI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/PAQ_I.htm
+PAQ679,How much exercise for good health,PAQ,HI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/PAQ_I.htm
+PAQ706,Days physically active at least 60 min.,PAQ,FGHI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/PAQ_I.htm
+PAQ710,Hours watch TV or videos past 30 days,PAQ,GHI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/PAQ_I.htm
+PAQ715,Hours use computer past 30 days,PAQ,GHI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/PAQ_I.htm
+PAQ722,Any physical activities past 7 days,PAQ,HI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/PAQ_I.htm
+PAQ724A,Physical activity aerobics,PAQ,HI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/PAQ_I.htm
+PAQ724AA,Physical activity walking,PAQ,HI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/PAQ_I.htm
+PAQ724AB,Physical activity wrestling,PAQ,HI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/PAQ_I.htm
+PAQ724AC,Physical activity frisbee,PAQ,HI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/PAQ_I.htm
+PAQ724AD,Physical activity backyard games,PAQ,HI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/PAQ_I.htm
+PAQ724AE,Physical activity trampoline,PAQ,HI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/PAQ_I.htm
+PAQ724AF,Physical activity horseback riding,PAQ,HI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/PAQ_I.htm
+PAQ724B,Physical activity baseball,PAQ,HI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/PAQ_I.htm
+PAQ724C,Physical activity basketball,PAQ,HI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/PAQ_I.htm
+PAQ724CM,Physical activity other,PAQ,HI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/PAQ_I.htm
+PAQ724D,Physical activity bike riding,PAQ,HI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/PAQ_I.htm
+PAQ724E,Physical activity cheerleading,PAQ,HI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/PAQ_I.htm
+PAQ724F,Physical activity dance,PAQ,HI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/PAQ_I.htm
+PAQ724G,Physical activity field hockey,PAQ,HI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/PAQ_I.htm
+PAQ724H,Physical activity football,PAQ,HI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/PAQ_I.htm
+PAQ724I,Physical activity golf,PAQ,HI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/PAQ_I.htm
+PAQ724J,Physical activity gymnastics,PAQ,HI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/PAQ_I.htm
+PAQ724K,Physical activity hiking,PAQ,HI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/PAQ_I.htm
+PAQ724L,Physical activity ice hockey,PAQ,HI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/PAQ_I.htm
+PAQ724M,Physical activity ice skating,PAQ,HI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/PAQ_I.htm
+PAQ724N,Physical activity jumping rope,PAQ,HI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/PAQ_I.htm
+PAQ724O,Physical activity lacrosse,PAQ,HI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/PAQ_I.htm
+PAQ724P,Physical activity martial arts,PAQ,HI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/PAQ_I.htm
+PAQ724Q,Physical activity playing games,PAQ,HI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/PAQ_I.htm
+PAQ724R,Physical activity roller blading,PAQ,HI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/PAQ_I.htm
+PAQ724S,Physical activity running,PAQ,HI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/PAQ_I.htm
+PAQ724T,Physical activity scooter riding,PAQ,HI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/PAQ_I.htm
+PAQ724U,Physical activity skateboarding,PAQ,HI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/PAQ_I.htm
+PAQ724V,Physical activity soccer,PAQ,HI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/PAQ_I.htm
+PAQ724W,Physical activity swimming,PAQ,HI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/PAQ_I.htm
+PAQ724X,Physical activity tennis,PAQ,HI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/PAQ_I.htm
+PAQ724Y,Physical activity track & field,PAQ,HI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/PAQ_I.htm
+PAQ724Z,Physical activity volleyball,PAQ,HI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/PAQ_I.htm
+PAQ731,Days played active video games,PAQ,HI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/PAQ_I.htm
+PAQ740,Use school facilities at lunch,PAQ,HI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/PAQ_I.htm
+PAQ742,Use school facilities for physical activ,PAQ,HI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/PAQ_I.htm
+PAQ744,Have PE during school days?,PAQ,HI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/PAQ_I.htm
+PAQ746,How often do you have PE or gym?,PAQ,HI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/PAQ_I.htm
+PAQ748,How long is the PE or gym class?,PAQ,HI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/PAQ_I.htm
+PAQ750,Enjoy participating in PE or recess,PAQ,HI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/PAQ_I.htm
+PAQ755,Participate in school sports?,PAQ,HI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/PAQ_I.htm
+PAQ759A,Participate in baseball,PAQ,HI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/PAQ_I.htm
+PAQ759B,Participate in basketball,PAQ,HI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/PAQ_I.htm
+PAQ759C,Participate in bocce ball,PAQ,HI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/PAQ_I.htm
+PAQ759D,Participate in cheerleading,PAQ,HI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/PAQ_I.htm
+PAQ759E,Participate in football,PAQ,HI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/PAQ_I.htm
+PAQ759F,Participate in golf,PAQ,HI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/PAQ_I.htm
+PAQ759G,Participate in gymnastics,PAQ,HI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/PAQ_I.htm
+PAQ759H,Participate in hockey,PAQ,HI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/PAQ_I.htm
+PAQ759I,Participate in lacrosse,PAQ,HI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/PAQ_I.htm
+PAQ759J,Participate in soccer,PAQ,HI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/PAQ_I.htm
+PAQ759K,Participate in swimming/diving,PAQ,HI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/PAQ_I.htm
+PAQ759L,Participate in tennis,PAQ,HI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/PAQ_I.htm
+PAQ759M,Participate in track and field,PAQ,HI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/PAQ_I.htm
+PAQ759N,Participate in volleyball,PAQ,HI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/PAQ_I.htm
+PAQ759O,Participate in wrestling,PAQ,HI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/PAQ_I.htm
+PAQ759P,Participate in other specify,PAQ,HI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/PAQ_I.htm
+PAQ759Q,Participate in dance,PAQ,HI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/PAQ_I.htm
+PAQ759R,Participate in frisbee,PAQ,HI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/PAQ_I.htm
+PAQ759S,Participate in running,PAQ,HI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/PAQ_I.htm
+PAQ759T,Participate in trampoline,PAQ,HI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/PAQ_I.htm
+PAQ759U,Participate in martial arts,PAQ,HI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/PAQ_I.htm
+PAQ759V,Participate in walking,PAQ,H,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/PAQ_H.htm
+PAQ762,Do you have recess during school?,PAQ,HI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/PAQ_I.htm
+PAQ764,How often do you have recess?,PAQ,HI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/PAQ_I.htm
+PAQ766,How long is the recess period?,PAQ,HI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/PAQ_I.htm
+PAQ770,Receive physical fitness award past yr,PAQ,HI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/PAQ_I.htm
+PAQ772A,Fitness award Fitnessgram,PAQ,HI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/PAQ_I.htm
+PAQ772B,Fitness award President's Challenge,PAQ,HI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/PAQ_I.htm
+PAQ772C,Fitness award other specify,PAQ,HI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/PAQ_I.htm
+PEASCCT1,Blood Pressure Comment,BPX,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BPX_J.htm
+PEASCST1,Blood Pressure Status,BPX,EFGH,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/BPX_H.htm
+PEASCTM1,Blood Pressure Time in Seconds,BPX,EFGH,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/BPX_H.htm
+RHD018,Estimated age in months at menarche,MCQ,J,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/MCQ_J.htm
+RIAGENDR,Gender,DEMO,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm
+RIDAGEEX,Age in Months at Exam - Recode,DEMO,EF,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/DEMO_F.htm
+RIDAGEMN,Age in months at screening - 0 to 24 mos,DEMO,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm
+RIDAGEYR,Age in years at screening,DEMO,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm
+RIDEXAGM,Age in months at exam - 0 to 19 years,DEMO,GHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm
+RIDEXAGY,Age in years at exam - 2 to 19 years,DEMO,G,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/DEMO_G.htm
+RIDEXMON,Six month time period,DEMO,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm
+RIDEXPRG,Pregnancy status at exam,DEMO,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm
+RIDRETH1,Race/Hispanic origin,DEMO,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm
+RIDRETH3,Race/Hispanic origin w/ NH Asian,DEMO,GHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm
+RIDSTATR,Interview/Examination status,DEMO,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm
+SDDSRVYR,Data release cycle,DEMO,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm
+SDMVPSU,Masked variance pseudo-PSU,DEMO,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm
+SDMVSTRA,Masked variance pseudo-stratum,DEMO,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm
+SIAINTRP,Interpreter used in SP Interview?,DEMO,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm
+SIALANG,Language of SP Interview,DEMO,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm
+SIAPROXY,Proxy used in SP Interview?,DEMO,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm
+SMAQUEX2,Questionnaire Mode Flag,SMQ,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/SMQ_J.htm
+SMD030,Age started smoking cigarettes regularly,SMQ,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/SMQ_J.htm
+SMD055,Age last smoked cigarettes regularly,SMQ,EFGHI,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/SMQ_I.htm
+SMD057,# cigarettes smoked per day when quit,SMQ,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/SMQ_J.htm
+SMD093,May I please see the pack of cigarettes,SMQ,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/SMQ_J.htm
+SMD100BR,Cigarette Brand/sub-brand,SMQ,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/SMQ_J.htm
+SMD100CO,FTC Carbon Monoxide Content,SMQ,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/SMQ_J.htm
+SMD100FL,Cigarette Filter type,SMQ,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/SMQ_J.htm
+SMD100LN,Cigarette Length,SMQ,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/SMQ_J.htm
+SMD100MN,Cigarette Menthol indicator,SMQ,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/SMQ_J.htm
+SMD100NI,FTC Nicotine Content,SMQ,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/SMQ_J.htm
+SMD100TR,FTC Tar Content,SMQ,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/SMQ_J.htm
+SMD630,Age first smoked whole cigarette,SMQ,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/SMQ_J.htm
+SMD641,# days smoked cigs during past 30 days,SMQ,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/SMQ_J.htm
+SMD650,Avg # cigarettes/day during past 30 days,SMQ,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/SMQ_J.htm
+SMDUPCA,Cig 12-digit Universal Product Code-UPC,SMQ,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/SMQ_J.htm
+SMQ020,Smoked at least 100 cigarettes in life,SMQ,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/SMQ_J.htm
+SMQ040,Do you now smoke cigarettes?,SMQ,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/SMQ_J.htm
+SMQ050Q,How long since quit smoking cigarettes,SMQ,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/SMQ_J.htm
+SMQ050U,Unit of measure (day/week/month/year),SMQ,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/SMQ_J.htm
+SMQ077,How soon after waking do you smoke,SMQ,EFG,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/SMQ_G.htm
+SMQ078,How soon after waking do you smoke,SMQ,HIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/SMQ_J.htm
+SMQ080,# days smoked cigs during past 30 days,SMQ,I,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/SMQ_I.htm
+SMQ620,Ever tried cigarette smoking,SMQ,EF,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/SMQ_F.htm
+SMQ621,Cigarettes smoked in entire life,SMQ,GHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/SMQ_J.htm
+SMQ660,Brands of cigarettes smoked/past mo,SMQ,EFG,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/SMQ_G.htm
+SMQ661,Brand of cigarettes smoked past 30 days,SMQ,HIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/SMQ_J.htm
+SMQ664B,Menthol or non-menthol BensonHedges,SMQ,EFG,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/SMQ_G.htm
+SMQ664C,Menthol or non-menthol Camels,SMQ,EFG,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/SMQ_G.htm
+SMQ664M,Menthol or non-menthol Marlboro,SMQ,EFG,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/SMQ_G.htm
+SMQ664O,Menthol or non-menthol other brand,SMQ,EFG,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/SMQ_G.htm
+SMQ664W,Menthol or non-menthol Winston,SMQ,EFG,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/SMQ_G.htm
+SMQ665A,Marlboro variety,SMQ,HIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/SMQ_J.htm
+SMQ665B,Camel variety,SMQ,HIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/SMQ_J.htm
+SMQ665C,Newport variety,SMQ,HIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/SMQ_J.htm
+SMQ665D,Other brand,SMQ,HIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/SMQ_J.htm
+SMQ666B,"Regular, light or ultralite BensonHedges",SMQ,EF,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/SMQ_F.htm
+SMQ666C,"Regular, light or ultralite Camels",SMQ,EF,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/SMQ_F.htm
+SMQ666K,"Regular, light or ultralite Kools",SMQ,EF,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/SMQ_F.htm
+SMQ666M,"Regular, light or ultralite Marlboro",SMQ,EF,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/SMQ_F.htm
+SMQ666O,"Regular, light or ultralite other brand",SMQ,EF,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/SMQ_F.htm
+SMQ666S,"Regular, light or ultralite Salem",SMQ,EF,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/SMQ_F.htm
+SMQ666W,"Regular, light or ultralite Winston",SMQ,EF,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/SMQ_F.htm
+SMQ670,Tried to quit smoking,SMQ,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/SMQ_J.htm
+SMQ848,# times stopped smoking cigarettes,SMQ,HIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/SMQ_J.htm
+SMQ852Q,How long were you able to stop smoking,SMQ,HIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/SMQ_J.htm
+SMQ852U,Unit of measure (day/week/month/year),SMQ,HIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/SMQ_J.htm
+SMQ890,Ever smoked a cigar even 1 time?,SMQ,IJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/SMQ_J.htm
+SMQ895,How many days smoked a cigar?,SMQ,IJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/SMQ_J.htm
+SMQ900,Ever used an e-cigarette?,SMQ,IJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/SMQ_J.htm
+SMQ905,How many days used an e-cigarette?,SMQ,IJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/SMQ_J.htm
+SMQ910,Ever used smokeless tobacco?,SMQ,IJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/SMQ_J.htm
+SMQ915,How many days used smokeless tobacco?,SMQ,IJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/SMQ_J.htm
+SMQ925,Ever smoked a cigarette even 1 time?,SMQ,I,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/SMQ_I.htm
+SMQ930,Age smoked first cigarette,SMQ,I,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/SMQ_I.htm
+SMQ935,Do you now smoke cigarettes?,SMQ,I,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/SMQ_I.htm
+WTINT2YR,Full sample 2 year interview weight,DEMO,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm
+WTMEC2YR,Full sample 2 year MEC exam weight,DEMO,EFGHIJ,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm

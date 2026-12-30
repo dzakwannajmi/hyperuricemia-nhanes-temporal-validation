@@ -1,0 +1,11 @@
+column,unique_values,example,reason
+SMD100BR,400,"b'', b'PALL MALL LIGHT', b'MARLBORO LIGHT'",identifier/free code -- not a clinical variable
+SMDUPCA,696,"b'', b'028200007841', b'012300000017'",identifier/free code -- not a clinical variable
+SDDSRVYR,6,"5.0, 6.0, 7.0, 8.0, 9.0, 10.0",constant within a cycle -- time marker (temporal leakage)
+BMIARMC,1,1.0,only one value in the training cycles -- carries no information
+BMIARML,1,1.0,only one value in the training cycles -- carries no information
+BMILEG,1,1.0,only one value in the training cycles -- carries no information
+BMIWAIST,1,1.0,only one value in the training cycles -- carries no information
+MCQ230D,1,66.0,only one value in the training cycles -- carries no information
+RIDSTATR,1,2.0,only one value in the training cycles -- carries no information
+SMAQUEX2,1,1.0,only one value in the training cycles -- carries no information

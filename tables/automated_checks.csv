@@ -1,0 +1,27 @@
+section,check,result
+17,net benefit = TP/n - FP/n x 0.25 at threshold 0.20,PASSED
+17,difference from 'treat all' is reported separately,PASSED
+18a,calibration curve axes match calibration_curve,PASSED
+10c,E/O = mean prediction / prevalence,PASSED
+10c,"CITL: after the shift, mean prediction = prevalence",PASSED
+10c,slope matches logistic regression from the library,PASSED
+10c,"AUC, Brier, and F1 match the library",PASSED
+9a,"test data of the third scheme: 5,035 people, all from E-I",PASSED
+9a,"split of the third scheme is saved, empty for cycle J",PASSED
+4a,"uric acid in J = CDC equation, other cycles unchanged",PASSED
+4a,rounding to 0.1 mg/dL does not change anyone's label,PASSED
+4a,creatinine in J = CDC equation,PASSED
+7a,"no uric acid, gout, cycle, or weights among the features",PASSED
+14c,every difference has an interval (8 models x all metrics x 2 comparators),PASSED
+14b,20 random splits per scheme for all models; no tested person is in the training data,PASSED
+14c,bootstrap standard error of AUC matches the DeLong formula (difference < 10 %),PASSED
+14d,"paired design: equal training size, no tested person is in the training data",PASSED
+5,participant flow adds up exactly,PASSED
+15a,17 ablation configurations were tested in cycle J,PASSED
+16,SHAP models refitted: 6 cycles + 120 random groups,PASSED
+7c,no 'refused' or 'don't know' codes remain in the features,PASSED
+10c,"hyperparameter table covers all models, and the numbers of trees match",PASSED
+13a,Holm-adjusted p values never decrease,PASSED
+12a,SVM is included in cross-validation,PASSED
+7f,no feature is constant in the training cycles,PASSED
+9a,nobody is in both the training and test data,PASSED

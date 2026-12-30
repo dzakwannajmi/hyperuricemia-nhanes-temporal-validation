@@ -1,0 +1,9 @@
+stage,count,type
+All NHANES 2007-2018 participants,59842,included
+Younger than 20 years,25072,excluded
+No uric acid value,3501,excluded
+Labeled,31269,remaining
+Ever diagnosed with gout (MCQ160N = 1),1481,excluded
+FINAL SAMPLE,29788,remaining
+"Hyperuricemia, harmonized instrument (HUA = 1)",5554,result
+"Hyperuricemia, raw data (HUA_RAW = 1)",5758,comparator

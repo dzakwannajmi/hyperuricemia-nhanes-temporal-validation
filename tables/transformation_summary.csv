@@ -1,0 +1,4 @@
+column,transformation,new_column,role
+BMXBMI,WHO categories (<25 / 25-30 / >=30),BMI_CATEGORY,descriptive
+RIDAGEYR,age groups (20-39 / 40-59 / 60+),AGE_GROUP,descriptive
+LBXSCR / BMXBMI / BMXWAIST,log1p -- moved to the pipeline (Section 10),(not stored),decision

@@ -1,0 +1,4 @@
+branch,columns_in_branch,steps,example
+num_log,3,median -> log1p,"LBXSCR, BMXBMI, BMXWAIST"
+num,165,median,"ALQ130, BMDSTATS, BMIHT, BMIWT, BMXARMC ..."
+cat,5,mode -> one-hot (min_frequency=50),"DMDCITZN, DMDEDUC2, DMDMARTL, RIAGENDR, RIDRETH1"

@@ -1,22 +1,22 @@
-# Data mentah dan turunannya: diunduh atau dibuat ulang oleh notebook
+# Raw and derived data: downloaded or recreated by the notebook
 Dataset/
 data/raw/
 data/interim/
 data/processed/
 data/cache/
 
-# Python dan Jupyter
+# Python and Jupyter
 .venv/
 venv/
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
 
-# Sistem dan editor
+# System and editor
 .DS_Store
 .vscode/
 .env
 
-# Naskah tidak disimpan di repositori ini
+# The manuscript is not stored in this repository
 *.docx
 *.joblib

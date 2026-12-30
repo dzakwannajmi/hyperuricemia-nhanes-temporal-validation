@@ -1,0 +1,11 @@
+scope,measure,rho_between_cycles,rho_random_groups,random_min,random_max,random_lower
+10 top variables,all cycle pairs,0.5806,0.6615,0.5386,0.7648,2/20
+10 top variables,cycle J vs other cycles,0.6339,0.661,0.2873,0.7988,6/20
+15 top variables,all cycle pairs,0.5045,0.6539,0.5769,0.7305,0/20
+15 top variables,cycle J vs other cycles,0.5721,0.6415,0.4686,0.7643,4/20
+25 top variables,all cycle pairs,0.5429,0.6309,0.557,0.6897,0/20
+25 top variables,cycle J vs other cycles,0.5923,0.6215,0.5155,0.7388,6/20
+50 top variables,all cycle pairs,0.7239,0.7562,0.714,0.7974,2/20
+50 top variables,cycle J vs other cycles,0.7572,0.7538,0.671,0.8209,10/20
+all variables,all cycle pairs,0.829,0.8337,0.8225,0.8531,6/20
+all variables,cycle J vs other cycles,0.8182,0.8333,0.8121,0.8479,1/20

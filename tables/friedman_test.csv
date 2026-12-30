@@ -1,0 +1,2 @@
+test,blocks,models,chi2_statistic,degrees_of_freedom,p_value,W_kendall,conclusion
+Friedman,10,8,62.6667,7,4.420204004429952e-11,0.8952,there are significant differences between models

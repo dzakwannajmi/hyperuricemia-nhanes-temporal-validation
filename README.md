@@ -1,66 +1,66 @@
-# Validasi Temporal Model Prediksi Hiperurisemia pada NHANES
+# Temporal Validation of Hyperuricemia Prediction Models on NHANES
 
-Kode, tabel, dan gambar untuk penelitian *Temporal Validation of Hyperuricemia Prediction Models Across NHANES Cycles with Laboratory Harmonization*.
+Code, tables, and figures for the study *Temporal Validation of Hyperuricemia Prediction Models Across NHANES Cycles with Laboratory Harmonization*.
 
-Model prediksi biasanya diuji pada pembagian data acak. Penelitian ini memeriksa apakah hasil itu masih berlaku pada periode baru. Delapan model dilatih pada siklus NHANES 2007–2016 dan diuji pada 2017–2018, lalu dibandingkan dengan rata-rata 20 pembagian acak. Alat laboratorium NHANES berganti pada 2017–2018, jadi nilainya disetarakan dulu dengan persamaan resmi CDC.
+Prediction models are usually tested on a random split of the data. This study checks whether those results still hold in a new period. Eight models are trained on NHANES cycles 2007–2016 and tested on 2017–2018, then compared with the mean of 20 random splits. The NHANES laboratory instrument changed in 2017–2018, so its values are first harmonized with the official CDC equations.
 
-> **Status:** artikelnya belum terbit.
+> **Status:** the article has not been published yet.
 
-## Hasil utama
+## Main results
 
-Angka berikut untuk model *stacking*. Kurung siku berisi interval kepercayaan 95%.
+These numbers are for the stacking model. Square brackets hold 95% confidence intervals.
 
-| Ukuran | Uji temporal (2017–2018) | Uji acak (rata-rata 20 pembagian) | Selisih |
+| Measure | Temporal test (2017–2018) | Random test (mean of 20 splits) | Difference |
 | --- | --- | --- | --- |
-| AUC | 0,810 | 0,808 | +0,001 [−0,015; +0,017] |
-| Skor Brier | 0,106 | 0,120 | −0,014 [−0,019; −0,008] |
-| Rasio kasus prediksi/teramati (E/O) | 1,26 | 1,02 | +0,238 [+0,171; +0,317] |
-| Manfaat bersih, ambang 0,20 | 0,062 | 0,081 | −0,020 [−0,030; −0,010] |
+| AUC | 0.810 | 0.808 | +0.001 [−0.015; +0.017] |
+| Brier score | 0.106 | 0.120 | −0.014 [−0.019; −0.008] |
+| Expected/observed case ratio (E/O) | 1.26 | 1.02 | +0.238 [+0.171; +0.317] |
+| Net benefit, threshold 0.20 | 0.062 | 0.081 | −0.020 [−0.030; −0.010] |
 
-- **Kemampuan membedakan risiko tidak terbukti turun**, tetapi risikonya diprediksi terlalu tinggi pada periode baru.
-- **Kesimpulan tentang kalibrasi bergantung pada penyetaraan alat.** Dengan nilai mentah, E/O hanya 1,06.
-- **Pembaruan intersep dengan 461 peserta** dari periode baru mengembalikan E/O ke rata-rata 1,00.
+- **Discrimination is not shown to fall**, but risk is predicted too high in the new period.
+- **The conclusion about calibration depends on the instrument harmonization.** With raw values, E/O is only 1.06.
+- **Updating the intercept with 461 participants** from the new period brings the mean E/O back to 1.00.
 
-Tabel lengkap ada di [`tables_en/ALL_TABLES.md`](tables_en/ALL_TABLES.md).
+All tables are in [`tables_article/ALL_TABLES.md`](tables_article/ALL_TABLES.md).
 
-![Selisih uji temporal dan uji acak](figures_en/figure_3_temporal_minus_random.png)
+![Temporal test minus random test](figures_article/figure_3_temporal_minus_random.png)
 
-## Menjalankan
+## Running the analysis
 
-Butuh Python 3.11 dan koneksi internet. Di Mac, pasang juga `libomp`, misalnya dengan `brew install libomp`.
+You need Python 3.11 and an internet connection. On a Mac, also install `libomp`, for example with `brew install libomp`.
 
 ```bash
 python3.11 -m venv .venv
 source .venv/bin/activate            # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
-python -m ipykernel install --user --name venv-hiperurisemia
+python -m ipykernel install --user --name venv-hyperuricemia
 ```
 
-Buka `notebooks/01_eksperimen_hiperurisemia.ipynb`, pilih kernel `venv-hiperurisemia`, lalu jalankan semua sel. Data CDC diunduh otomatis. Rincian waktu, pengaturan, dan masalah yang mungkin muncul ada di [`REPRODUKSI.md`](REPRODUKSI.md).
+Open `notebooks/01_hyperuricemia_experiments.ipynb`, choose the `venv-hyperuricemia` kernel, and run all cells. The CDC data are downloaded automatically. Run times, settings, and possible problems are described in [`REPRODUCING.md`](REPRODUCING.md).
 
-## Isi repositori
+## Repository contents
 
-| Lokasi | Isi |
+| Location | Contents |
 | --- | --- |
-| `notebooks/` | Seluruh analisis beserta keluarannya |
-| `tables_en/` | 10 tabel utama dan 10 tabel tambahan (S1–S10), berbahasa Inggris |
-| `figures_en/` | 6 gambar naskah, berbahasa Inggris |
-| `tables/`, `figures/` | Hasil lengkap untuk memeriksa angka |
-| `data/referensi/` | Arti kolom dan kode khusus, diringkas dari buku kode CDC |
-| `skrip/pemeriksaan/` | Hitungan ulang terpisah yang tidak memakai kode notebook |
-| [`DATA.md`](DATA.md) | Sumber data, kriteria peserta, dan persamaan penyetaraan |
-| [`REPRODUKSI.md`](REPRODUKSI.md) | Cara menjalankan ulang dan mencocokkan hasil |
+| `notebooks/` | The full analysis with its outputs |
+| `tables_article/` | 10 main tables and 10 supplementary tables (S1–S10) |
+| `figures_article/` | 6 article figures |
+| `tables/`, `figures/` | Full results for checking the numbers |
+| `data/reference/` | Column meanings and special codes, condensed from the CDC codebooks |
+| `scripts/checks/` | Separate recalculations that do not use the notebook code |
+| [`DATA.md`](DATA.md) | Data source, participant criteria, and harmonization equations |
+| [`REPRODUCING.md`](REPRODUCING.md) | How to rerun the analysis and compare the results |
 
-## Keterbatasan
+## Limitations
 
-- Hanya ada satu periode baru, jadi pergeserannya belum tentu berulang pada periode lain.
-- Besar pergeseran kalibrasi peka terhadap ketepatan persamaan penyetaraan.
-- Model belum diuji di luar NHANES dan **tidak ditujukan untuk diagnosis atau keputusan klinis**.
+- There is only one new period, so the shift may not repeat in other periods.
+- The size of the calibration shift is sensitive to the accuracy of the harmonization equations.
+- The models have not been tested outside NHANES and are **not intended for diagnosis or clinical decisions**.
 
-## Pemakaian AI
+## Use of AI
 
-Claude (Anthropic) dipakai untuk menulis dan menjalankan kode analisis versi ini, serta membuat tabel, gambar, dan dokumentasi ini.
+Claude (Anthropic) was used to write and run this version of the analysis code, and to create the tables, figures, and this documentation.
 
-## Data dan sitasi
+## Data and citation
 
-Data berasal dari [NHANES](https://wwwn.cdc.gov/nchs/nhanes/), National Center for Health Statistics, Centers for Disease Control and Prevention. Cara menyitasi artikel akan ditambahkan setelah terbit.
+The data come from [NHANES](https://wwwn.cdc.gov/nchs/nhanes/), National Center for Health Statistics, Centers for Disease Control and Prevention. Instructions for citing the article will be added after publication.
