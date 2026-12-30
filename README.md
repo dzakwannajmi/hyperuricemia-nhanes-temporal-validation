@@ -64,3 +64,7 @@ Claude (Anthropic) was used to write and run this version of the analysis code, 
 ## Data and citation
 
 The data come from [NHANES](https://wwwn.cdc.gov/nchs/nhanes/), National Center for Health Statistics, Centers for Disease Control and Prevention. Instructions for citing the article will be added after publication.
+
+## License
+
+The code is available under the [MIT License](LICENSE). NHANES data come from CDC and are not covered by this license.
